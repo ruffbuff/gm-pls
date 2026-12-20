@@ -1,41 +1,19 @@
-# Grind Me Pls: библиотека билдов
+# Grind Me Pls
 
-Билды для Path of Exile 2, которые открываются в программе **Grind Me Pls**. Каждый билд лежит отдельным файлом в папке `builds`.
+[English](README.md) · [Русский](README.ru.md)
 
-Программа пока готовится к бете. Её выпуски появятся здесь, в разделе Releases.
+A Windows desktop app for Path of Exile 2: builds, gear, gems, the passive tree, prices, crafting, campaign help, a loot filter helper and an in-game overlay.
 
-## Что можно добавить
+> **Beta.** Releases are published under [Releases](../../releases). The app can update itself from here.
 
-- билд, который вы собрали сами;
-- билд другого автора, если он разрешил его опубликовать. В поле `permission` укажите, где это видно.
+## Install
 
-**Нельзя:** копировать тексты, картинки и билды с других сайтов без разрешения автора. На чужой гайд можно сослаться в поле `source`, а описание написать своими словами.
+Download the Windows installer ending in `x64-setup.exe` from [Releases](../../releases). For the ZIP version, extract the entire archive and run `Grind Me Pls.exe` with the `engine` folder beside it.
 
-## Как добавить билд
+Prices come from the GGG exchange and poe.ninja. Game data includes [RePoE](https://repoe-fork.github.io/poe2). Path of Building handles build calculations. The optional AI assistant uses your own Claude or OpenAI key.
 
-1. В Grind Me Pls откройте билд, затем «Ещё» и сохраните файл билда.
-2. Скопируйте `template.json` в папку `builds` под именем билда: латиница, цифры и дефис, например `lich-ice-nova.json`.
-3. Заполните поля, а в `build` вставьте содержимое сохранённого файла.
-4. Проверьте: `node tools/check.mjs`. Нужен только Node.js 20 или новее. Проверка заодно обновит список `index.json`.
+## Game rules
 
-| Поле | Что писать |
-|---|---|
-| `title` | Название билда |
-| `author` | Имя автора и ссылка на него, если есть |
-| `rights` | `own`: билд ваш. `permission`: автор разрешил |
-| `permission` | Ссылка или слова о разрешении, нужно для `permission` |
-| `about` | Одно-два предложения своими словами |
-| `stage` | Для чего билд: `leveling`, `maps`, `endgame`, `bosses` |
-| `patch` | Версия игры |
-| `source` | Ссылка на гайд или видео, необязательно |
-| `build` | Файл билда из программы |
+Grind Me Pls is independent and is neither affiliated with nor endorsed by Grinding Gear Games. It does not read game memory, control your character or make purchases. See [GGG’s terms](https://www.pathofexile.com/legal/terms-of-use-and-privacy-policy).
 
-## Права
-
-Билды и описания: [CC BY 4.0](LICENSE). Их можно брать и переделывать, если указать автора.
-
-Программа Grind Me Pls под эту лицензию не попадает, все права на неё защищены.
-
-Проект не связан с Grinding Gear Games и не одобрен ими. Path of Exile принадлежит Grinding Gear Games.
-
-Если здесь лежит ваш билд, а вы этого не хотели, напишите в Issues, и мы его уберём.
+[Community builds](builds) and their descriptions are licensed under [CC BY 4.0](LICENSE). This license excludes the application.
