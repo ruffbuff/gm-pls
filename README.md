@@ -6,14 +6,27 @@ A Windows desktop app for Path of Exile 2: builds, gear, gems, the passive tree,
 
 > **Beta.** Releases are published under [Releases](../../releases). The app can update itself from here.
 
+
 ## Install
 
-Download the Windows installer ending in `x64-setup.exe` from [Releases](../../releases). For the ZIP version, extract the entire archive and run `Grind Me Pls.exe` with the `engine` folder beside it.
+Download and run the Windows installer ending in `-setup.exe` from [Releases](../../releases). For a portable copy, extract the full ZIP and keep `engine` beside `Grind Me Pls.exe`.
 
-Prices come from the GGG exchange and poe.ninja. Game data includes [RePoE](https://repoe-fork.github.io/poe2). Path of Building handles build calculations. The optional AI assistant uses your own Claude or OpenAI key.
+## Assistant and voice
 
-## Game rules
+AI is optional. Choose a connection in Assistant settings.
 
-Grind Me Pls is independent and is neither affiliated with nor endorsed by Grinding Gear Games. It does not read game memory, control your character or make purchases. See [GGG’s terms](https://www.pathofexile.com/legal/terms-of-use-and-privacy-policy).
+- **Your subscription** — install your provider’s command-line tool (CLI), such as Claude Code or Codex. Sign in through the terminal and select that CLI in the app. Access and limits depend on your plan.
+- **API key** — use your own Anthropic, OpenAI, Google or xAI key. Your provider bills API usage separately.
+- **Own LLM** — connect to an OpenAI-compatible server on your PC or home network.
 
-[Community builds](builds) and their descriptions are licensed under [CC BY 4.0](LICENSE). This license excludes the application.
+Enable voice in overlay settings and use the assigned hotkey in game. Whisper transcribes speech on your PC. Audio is neither saved nor uploaded. Your selected assistant receives the text. End your phrase with “cancel” or “отмена” to cancel.
+
+## Builds and feedback
+
+Submit [community builds](builds) by pull request. Use [Issues](../../issues/new/choose) for bugs and ideas. We use `app` for the application and `builds` for character builds. See [contribution guidelines](CONTRIBUTING.md).
+
+## Data and rights
+
+Prices come from the GGG exchange and poe.ninja. Game data includes [RePoE](https://repoe-fork.github.io/poe2). Path of Building handles calculations. The app does not read game memory, control your character or make purchases.
+
+Independent project. Neither affiliated with nor endorsed by Grinding Gear Games. [Application license](LICENSE) · [Builds and descriptions — CC BY 4.0](builds/LICENSE).

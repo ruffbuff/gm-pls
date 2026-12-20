@@ -1,18 +1,21 @@
 {
- "version": "0.58.4",
+ "version": "0.60.0",
  "date": "2026-12-21",
- "title": "Без чёрного окна и с установщиком",
+ "title": "Язык интерфейса, модели CLI и история проверок",
  "url": "https://github.com/ruffbuff/gm-pls/releases/latest",
  "notes": {
   "new": [
-   "Установщик: программа и движок расчётов ставятся в одну папку, появляется ярлык в меню «Пуск»"
+   "Выбор моделей CLI и история проверок за 20 часов.",
+   "Выбор языка при первом запуске и в настройках. Английский перевод в бете.",
+   "Черновики GitHub Issues и импорт файлов сообщества."
   ],
-  "better": [],
-  "fixed": [
-   "При запуске больше не открывается окно терминала"
-  ]
+  "better": [
+   "Компактный экран фильтра лута.",
+   "Проверка обновлений при запуске и каждый час."
+  ],
+  "fixed": []
  },
- "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.58.4/GrindMePls-0.58.4-win.zip",
- "sha256": "158748ff060febbfd8b69122a6f21b3371ff20ba120f40015190b46cb01d4af1",
- "size": 96129742
+ "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.60.0/GrindMePls-0.60.0-win.zip",
+ "sha256": "f2d1fc0f7ddd8cb71c36606f220cc4c1c2be2725d924dbc7d44ebd1cb0b39e40",
+ "size": 96239673
 }
