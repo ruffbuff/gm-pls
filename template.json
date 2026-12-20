@@ -1,0 +1,11 @@
+{
+ "title": "Название билда",
+ "author": { "name": "Ваше имя", "link": "" },
+ "rights": "own",
+ "permission": "",
+ "about": "Одно-два предложения: как играется и чем хорош.",
+ "stage": ["maps"],
+ "patch": "1.0.0",
+ "source": "",
+ "build": { "format": "poe2helper-build", "version": 1, "patch": "", "build": {} }
+}
