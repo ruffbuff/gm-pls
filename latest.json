@@ -1,32 +1,34 @@
 {
- "version": "0.67.0",
- "date": "2026-12-27",
- "title": "Синхронизация и галерея билдов",
+ "version": "0.68.0",
+ "date": "2026-12-28",
+ "title": "Установщик и галерея",
  "url": "https://github.com/ruffbuff/gm-pls/releases/latest",
  "en": {
-  "title": "Sync and build gallery",
+  "title": "Installer and gallery",
   "notes": {
    "new": [
-    "Sign in and link your progress: builds and a few settings are the same on all your PCs; if both sides change a build, the other version is kept as a copy",
-    "Gallery: publish your builds, find others, like them, add them to Foreign and report unsuitable ones"
+    "The installer is light now: the calculation engine is downloaded once at the first start and kept in the program data folder"
    ],
    "better": [
-    "Without signing in everything works as before: builds stay on your PC only"
+    "The build gallery looks like the Builds section: a list on the left, details on the right, search, sorting and tags"
    ],
-   "fixed": []
+   "fixed": [
+    "Ascendancy nodes are no longer enlarged by the node size setting and no longer overlap"
+   ]
   }
  },
  "notes": {
   "new": [
-   "Вошли в аккаунт и связали прогресс — билды и часть настроек одинаковы на всех ваших ПК, при двух правках сразу вторая версия сохраняется копией",
-   "Галерея: публикуйте свои билды, ищите чужие, ставьте лайки, добавляйте себе в «Чужие» и жалуйтесь на неподходящие"
+   "Установщик стал лёгким: движок расчётов скачивается один раз при первом запуске и хранится в папке данных программы"
   ],
   "better": [
-   "Без входа всё работает как раньше: билды остаются только на вашем ПК"
+   "Галерея билдов оформлена так же, как раздел «Сборки»: список слева, подробности справа, поиск, сортировка и теги"
   ],
-  "fixed": []
+  "fixed": [
+   "Узлы асценданси больше не раздуваются настройкой размера узлов и не налезают друг на друга"
+  ]
  },
- "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.67.0/GrindMePls-0.67.0-win.zip",
- "sha256": "df412d695b4388e0ed13c1826b2ced204c115557d52e771328a617595c0fe575",
- "size": 97872828
+ "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.0/GrindMePls-0.68.0-win.zip",
+ "sha256": "72de51cb31a7659354d15f8e6bfffb8dbd4cb6c2f4ffedfc51867001eaf17f37",
+ "size": 80942360
 }
