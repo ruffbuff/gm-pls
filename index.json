@@ -1,4 +1,59 @@
 {
  "format": 1,
- "builds": []
+ "builds": [
+  {
+   "id": "galvanic-rounds-deadeye",
+   "title": "Galvanic Rounds Deadeye (final)",
+   "author": {
+    "name": "Legi",
+    "link": "https://maxroll.gg/poe2/planner/k27tan0j"
+   },
+   "rights": "permission",
+   "about": "Crossbow Deadeye built on lightning bolts: swap between Galvanic Rounds, Stormblast Bolts and Shockburst Shards. Herald of Thunder explodes shocked kills, the talisman off-hand gives Pounce and Rend. Defence is Energy Shield plus Evasion with deflection capped.",
+   "stage": [
+    "endgame"
+   ],
+   "patch": "1.0.1",
+   "source": "https://maxroll.gg/poe2/planner/k27tan0j",
+   "cls": 1,
+   "asc": "Deadeye",
+   "size": 49438
+  },
+  {
+   "id": "lightning-minion-infernalist",
+   "title": "Lightning Minion Infernalist (late)",
+   "author": {
+    "name": "Helm Breaker",
+    "link": "https://maxroll.gg/poe2/planner/o89ypr0j"
+   },
+   "rights": "permission",
+   "about": "Minion Infernalist with many summons: Unearth, Raging Spirits, Skeletal Clerics, Infernal Hound, Demon Magus, Chaos Zealots, Spectres and Skeletal Warriors. Curses and support spells such as Elemental Weakness, Sigil of Power and Pain Offering back them up.",
+   "stage": [
+    "endgame"
+   ],
+   "patch": "1.0.1",
+   "source": "https://maxroll.gg/poe2/planner/o89ypr0j",
+   "cls": 0,
+   "asc": "Infernalist",
+   "size": 57032
+  },
+  {
+   "id": "rain-of-arrows-master-at-arms",
+   "title": "Rain of Arrows Master at Arms (final)",
+   "author": {
+    "name": "Dr3adful",
+    "link": "https://maxroll.gg/poe2/planner/bsbbvr0j"
+   },
+   "rights": "permission",
+   "about": "Bow build that clears packs with Rain of Arrows and Herald of Blood, switches to Sandblast and High Velocity Rounds for tough targets, and stays alive on leech and sustain.",
+   "stage": [
+    "endgame"
+   ],
+   "patch": "1.0.1",
+   "source": "https://maxroll.gg/poe2/planner/bsbbvr0j",
+   "cls": 2,
+   "asc": "Master at Arms",
+   "size": 43952
+  }
+ ]
 }

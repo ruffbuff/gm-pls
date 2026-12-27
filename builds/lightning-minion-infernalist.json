@@ -1,0 +1,2511 @@
+{
+ "title": "Lightning Minion Infernalist (late)",
+ "author": {
+  "name": "Helm Breaker",
+  "link": "https://maxroll.gg/poe2/planner/o89ypr0j"
+ },
+ "rights": "permission",
+ "permission": "Builds taken from the author guide on Maxroll; the project owner confirmed that use is allowed.",
+ "about": "Minion Infernalist with many summons: Unearth, Raging Spirits, Skeletal Clerics, Infernal Hound, Demon Magus, Chaos Zealots, Spectres and Skeletal Warriors. Curses and support spells such as Elemental Weakness, Sigil of Power and Pain Offering back them up.",
+ "stage": [
+  "endgame"
+ ],
+ "patch": "1.0.1",
+ "source": "https://maxroll.gg/poe2/planner/o89ypr0j",
+ "build": {
+  "format": "poe2helper-build",
+  "version": 1,
+  "patch": "1.0.1.2.2",
+  "build": {
+   "name": "Lightning Minion Infernalist Leveling an - Late",
+   "group": "foreign",
+   "cls": "",
+   "link": "https://maxroll.gg/poe2/planner/o89ypr0j",
+   "gems": "Skeletal Warrior + Sacrificial Lamb I + Essence Harvest + Meat Shield II + Maim + Deathmarch\nSpectre + Muster + Wildshards II + Pierce III + Projectile Acceleration + Feeding Frenzy I\nElemental Weakness + Prolonged Duration II + Efficiency II + Cursed Ground + Heightened Curse + Ritualistic Curse\nPain Offering + Danse Macabre + Meat Shield II + Efficiency II + Elemental Army + Prolonged Duration II\nSkeletal Cleric + Rapid Casting II + Essence Harvest + Meat Shield II + Deathmarch + Minion Mastery\nConvalescence + Cooldown Recovery II + Prolonged Duration II + Uhtred's Constellation + Rapid Casting II\nUnearth + Muster + Feeding Frenzy II + Rage III + Efficiency II + Rapid Attacks II\nFrost Bomb + Spell Echo + Overabundance II + Long Fuse II + Potent Exposure + Prolonged Duration II\nDemon Magus + Romira's Requital + Spell Cascade + Magnified Area II\nRavenous Swarm + Rage III + Brutality II + Rapid Attacks II + Uruk's Smelting + Heft\nRaging Spirits + Feeding Frenzy II + Muster + Rage III + Tecrod's Revenge + Rapid Attacks II\nSkeletal Warrior + Sacrificial Lamb I + Essence Harvest + Meat Shield II + Maim + Deathmarch\nSpectre + Muster + Wildshards II + Pierce III + Vilenta's Propulsion + Esh's Radiance\nElemental Weakness + Prolonged Duration II + Efficiency II + Cursed Ground + Heightened Curse + Ritualistic Curse\nPain Offering + Danse Macabre + Meat Shield II + Efficiency II + Elemental Army + Prolonged Duration II\nSkeletal Cleric + Rapid Casting II + Essence Harvest + Meat Shield II + Deathmarch + Minion Mastery\nConvalescence + Cooldown Recovery II + Prolonged Duration II + Uhtred's Constellation + Rapid Casting II + Atziri's Communion\nSkeletal Brute + Master's Will + Efficiency II + Prolonged Duration II + Magnified Area II + Muster\nFrost Bomb + Spell Echo + Overabundance II + Long Fuse II + Potent Exposure + Prolonged Duration II\nDemon Magus + Romira's Requital + Spell Cascade + Magnified Area II\nRavenous Swarm + Brutality II + Uruk's Smelting + Uul-Netol's Embrace + Rage III + Rapid Attacks II\nRaging Spirits + Feeding Frenzy II + Muster + Rage III + Tecrod's Revenge + Rapid Attacks II",
+   "notes": "Minion Infernalist with many summons: Unearth, Raging Spirits, Skeletal Clerics, Infernal Hound, Demon Magus, Chaos Zealots, Spectres and Skeletal Warriors. Curses and support spells such as Elemental Weakness, Sigil of Power and Pain Offering back them up.",
+   "items": {},
+   "stages": [],
+   "tree": {
+    "cls": 0,
+    "asc": "Infernalist",
+    "nodes": [
+     "4739",
+     "18845",
+     "1755",
+     "41965",
+     "51184",
+     "22314",
+     "22821",
+     "3823",
+     "39037",
+     "61027",
+     "49512",
+     "14543",
+     "8616",
+     "46819",
+     "3242",
+     "59636",
+     "36994",
+     "45918",
+     "44733",
+     "1433",
+     "95",
+     "8737",
+     "56284",
+     "1928",
+     "23880",
+     "13174",
+     "14439",
+     "49256",
+     "32474",
+     "55888",
+     "31238",
+     "48552",
+     "44495",
+     "50104",
+     "37594",
+     "8983",
+     "33612",
+     "40200",
+     "61842",
+     "33240",
+     "24039",
+     "46016",
+     "57710",
+     "40783",
+     "15358",
+     "10320",
+     "14548",
+     "3443",
+     "55180",
+     "59541",
+     "63545",
+     "47155",
+     "23382",
+     "229",
+     "27491",
+     "7424",
+     "15782",
+     "53675",
+     "59498",
+     "54814",
+     "59093",
+     "4140",
+     "4725",
+     "49593",
+     "34493",
+     "17229",
+     "65328",
+     "48565",
+     "54964",
+     "23078",
+     "47168",
+     "6006",
+     "38105",
+     "44299",
+     "13769",
+     "2254",
+     "14666",
+     "9642",
+     "11672",
+     "48030",
+     "62436",
+     "3215",
+     "7793",
+     "18348",
+     "41372",
+     "6715",
+     "116",
+     "28544",
+     "11679",
+     "15885",
+     "22783",
+     "17501",
+     "54036",
+     "56956",
+     "54632",
+     "36507",
+     "29432",
+     "4061",
+     "517",
+     "61042",
+     "54453",
+     "19006",
+     "39461",
+     "29123",
+     "7960",
+     "18746",
+     "8854",
+     "46644",
+     "46384",
+     "1823",
+     "47931",
+     "33722",
+     "9065",
+     "752",
+     "47420",
+     "64653",
+     "52676",
+     "25363",
+     "34531",
+     "11048",
+     "42825",
+     "21404",
+     "4931",
+     "14342",
+     "23940",
+     "10742",
+     "41991",
+     "61026",
+     "49455",
+     "13537",
+     "15408",
+     "34006"
+    ],
+    "total": 0,
+    "ws": {}
+   },
+   "source": "bp",
+   "author": "Helm Breaker",
+   "plan": {
+    "skills": [
+     {
+      "gem": "Skeletal Warrior",
+      "levels": [
+       92,
+       94
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Sacrificial Lamb I",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Essence Harvest",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Meat Shield II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Maim",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Deathmarch",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Spectre",
+      "levels": [
+       92,
+       94
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Muster",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Wildshards II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Pierce III",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Projectile Acceleration",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Feeding Frenzy I",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Elemental Weakness",
+      "levels": [
+       92,
+       94
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Prolonged Duration II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Efficiency II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Cursed Ground",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Heightened Curse",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Ritualistic Curse",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Pain Offering",
+      "levels": [
+       92,
+       94
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Danse Macabre",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Meat Shield II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Efficiency II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Elemental Army",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Prolonged Duration II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Skeletal Cleric",
+      "levels": [
+       92,
+       94
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Rapid Casting II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Essence Harvest",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Meat Shield II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Deathmarch",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Minion Mastery",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Convalescence",
+      "levels": [
+       92,
+       94
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Cooldown Recovery II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Prolonged Duration II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Uhtred's Constellation",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rapid Casting II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Unearth",
+      "levels": [
+       92,
+       94
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Muster",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Feeding Frenzy II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rage III",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Efficiency II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rapid Attacks II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Frost Bomb",
+      "levels": [
+       92,
+       94
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Spell Echo",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Overabundance II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Long Fuse II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Potent Exposure",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Prolonged Duration II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Demon Magus",
+      "levels": [
+       92,
+       94
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Romira's Requital",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Spell Cascade",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Magnified Area II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Ravenous Swarm",
+      "levels": [
+       92,
+       94
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Rage III",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Brutality II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rapid Attacks II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Uruk's Smelting",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Heft",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Raging Spirits",
+      "levels": [
+       92,
+       94
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Feeding Frenzy II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Muster",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rage III",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Tecrod's Revenge",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rapid Attacks II",
+        "levels": [
+         92,
+         94
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Skeletal Warrior",
+      "levels": [
+       95,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Sacrificial Lamb I",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Essence Harvest",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Meat Shield II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Maim",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Deathmarch",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Spectre",
+      "levels": [
+       95,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Muster",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Wildshards II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Pierce III",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Vilenta's Propulsion",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Esh's Radiance",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Elemental Weakness",
+      "levels": [
+       95,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Prolonged Duration II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Efficiency II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Cursed Ground",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Heightened Curse",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Ritualistic Curse",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Pain Offering",
+      "levels": [
+       95,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Danse Macabre",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Meat Shield II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Efficiency II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Elemental Army",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Prolonged Duration II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Skeletal Cleric",
+      "levels": [
+       95,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Rapid Casting II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Essence Harvest",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Meat Shield II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Deathmarch",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Minion Mastery",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Convalescence",
+      "levels": [
+       95,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Cooldown Recovery II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Prolonged Duration II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Uhtred's Constellation",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rapid Casting II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Atziri's Communion",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Skeletal Brute",
+      "levels": [
+       95,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Master's Will",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Efficiency II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Prolonged Duration II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Magnified Area II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Muster",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Frost Bomb",
+      "levels": [
+       95,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Spell Echo",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Overabundance II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Long Fuse II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Potent Exposure",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Prolonged Duration II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Demon Magus",
+      "levels": [
+       95,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Romira's Requital",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Spell Cascade",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Magnified Area II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Ravenous Swarm",
+      "levels": [
+       95,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Brutality II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Uruk's Smelting",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Uul-Netol's Embrace",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rage III",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rapid Attacks II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Raging Spirits",
+      "levels": [
+       95,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Feeding Frenzy II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Muster",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rage III",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Tecrod's Revenge",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rapid Attacks II",
+        "levels": [
+         95,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     }
+    ],
+    "slots": [
+     {
+      "slot": "Body Armour",
+      "raw": "BodyArmour1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "",
+      "text": "Corvus Mantle (Str/Int Base)\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. # to Spirit\r\n2. #% increased Energy Shield (local)\r\n3. # to maximum Energy Shield (local)\r\n\r\n**Optional:**\r\n1. #% increased Spirit Reservation Efficiency of Skills\r\n2. Pseudo +#% total Resistance\r\n3. # to Intelligence\r\n\r\n**Notes**\r\n-------------------\r\nc"
+     },
+     {
+      "slot": "Weapon 1",
+      "raw": "Weapon1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "",
+      "text": "Rattling Sceptre\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. 4 to Level of all Minion Skills\r\n2. #% increased Spirit (local)\r\n3. Allies in your Presence deal #% increased Damage\r\n\r\n**Optional:**\r\n1. Allies in your Presence have #% increased Cast Speed\r\n2. #% increased Presence Area of Effect\r\n3. Allies in your Presence have #% to all Elemental Resistances"
+     },
+     {
+      "slot": "Helmet",
+      "raw": "Helm1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "",
+      "text": "{{color:#a2cffb|**Kamasan Tiara (Int Base)**}}\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. 2 to Level of all Minion Skills\r\n\r\n**Optional:**\r\n1. Pseudo +#% total Resistance\r\n2. #% increased Energy Shield (local)\r\n3. # to maximum Energy Shield (local)\r\n4. # to maximum Life\r\n5. # to Intelligence\r\n6. #% increased Spirit Reservation Efficiency of Skills"
+     },
+     {
+      "slot": "Offhand 1",
+      "raw": "Offhand1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "Prism Guardian",
+      "text": "Intricate Crest Shield (Str/Int Base)\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. +(39-61) to Spirit\r\n2. +(8-24)% to all Elemental Resistances\r\n3. +(16-37) to Dexterity"
+     },
+     {
+      "slot": "Amulet",
+      "raw": "Amulet1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "",
+      "text": "Amber Amulet\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. 2 to Level of all Minion Skills\r\n\r\n**Optional:**\r\n1. # to Spirit\r\n2. # to maximum Energy Shield\r\n3. #% increased maximum Energy Shield\r\n4. Pseudo +#% total Resistance\r\n5. #% to Chaos Resistance\r\n6. Pseudo +# total Attributes"
+     },
+     {
+      "slot": "Ring 1",
+      "raw": "Ring1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "",
+      "text": "Topaz Ring\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. Minions deal #% increased Damage\r\n2. Pseudo +#% total Resistance\r\n3. # to maximum Life\r\n\r\n**Optional:**\r\n1. Minions have #% increased Attack and Cast Speed\r\n2. Minions have #% to all Elemental Resistances"
+     },
+     {
+      "slot": "Ring 2",
+      "raw": "Ring2",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "",
+      "text": "Sapphire Ring\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. Enemies in your Presence Gain #% of Damage as Extra Chaos Damage\r\n2. Allies in your Presence Gain #% of Damage as Extra Chaos Damage"
+     },
+     {
+      "slot": "Gloves",
+      "raw": "Gloves1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "",
+      "text": "{{color:#a2cffb|**Vaal Gloves (Int Base)**}}\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. Pseudo +#% total Resistance\r\n2. # to maximum Energy Shield (local)\r\n3. #% increased Energy Shield (local)\r\n4. # to maximum Life\r\n5. Pseudo +# total Attributes"
+     },
+     {
+      "slot": "Boots",
+      "raw": "Boots1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "Bones of Ullr",
+      "text": "{{color:#a2cffb|**Runemastered Lattice Sandals (Int Base)**}}\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. (16-37)% increased Reservation Efficiency of Skills which create Undead Minions"
+     },
+     {
+      "slot": "Flask 1",
+      "raw": "Flask1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "",
+      "text": "Ultimate Life Flask\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. Gains # Charges per Second (local)\r\n2. #% increased Recovery rate (local)"
+     },
+     {
+      "slot": "Flask 2",
+      "raw": "Flask1",
+      "x": 1,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "Lavianga's Spirits",
+      "text": "Gargantuan Mana Flask\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. This Flask cannot be Used but applies its Effect constantly (local)\r\n2. (70-80)% reduced Amount Recovered (local)"
+     },
+     {
+      "slot": "Trinket1",
+      "raw": "Trinket1",
+      "x": 2,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "",
+      "text": "Dousing Charm"
+     },
+     {
+      "slot": "Weapon 2",
+      "raw": "Weapon2",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "",
+      "text": "Rattling Sceptre\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. #% increased Spirit (local)\r\n2. Allies in your Presence deal #% increased Damage\r\n3. Allies in your Presence have #% increased Attack Speed\r\n4. # to Level of all Minion Skills\r\n5. #% increased Presence Area of Effect"
+     },
+     {
+      "slot": "Offhand 2",
+      "raw": "Offhand2",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "Prism Guardian",
+      "text": "Intricate Crest Shield (Str/Int Base)\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. 2 to Level of all Minion Skills\r\n2. #% increased Energy Shield (local)\r\n3. # to maximum Energy Shield (local)\r\n\r\n**Optional:**\r\n1. Pseudo +#% total Resistance\r\n2. # to Intelligence"
+     },
+     {
+      "slot": "Trinket1",
+      "raw": "Trinket1",
+      "x": 3,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "Sanguis Heroum",
+      "text": "Staunching Charm\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. Gains (0.15-0.2) Charges per Second (local)\r\n2. Creates Consecrated Ground on use (local)"
+     },
+     {
+      "slot": "Trinket1",
+      "raw": "Trinket1",
+      "x": 4,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "Nascent Hope",
+      "text": "Thawing Charm\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. (20-25)% Chance to gain a charge when you kill an enemy\r\n2. Energy Shield Recharge starts on use (local)"
+     },
+     {
+      "slot": "Belt",
+      "raw": "Belt1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       94
+      ],
+      "unique": "",
+      "text": "Linen Belt\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. Minions have #% Surpassing chance to fire an additional Projectile\r\n2. Pseudo +#% total Resistance\r\n3. # to maximum Life\r\n4. Minions have #% increased maximum Life\r\n\r\n**Optional:**\r\n1. #% chance to gain Archon of Undeath when you create an Offering\r\n2. #% increased Reservation Efficiency of Minion Skills\r\n3. # to maximum Mana\r\n4. #% increased Mana Recovery from Flasks\r\n5. # to Strength"
+     },
+     {
+      "slot": "Body Armour",
+      "raw": "BodyArmour1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       95,
+       100
+      ],
+      "unique": "",
+      "text": "Corvus Mantle (Str/Int Base)\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. # to Spirit\r\n2. #% increased Armour and Energy Shield (local)\r\n3. # to maximum Energy Shield (local)\r\n4. #% increased Spirit Reservation Efficiency of Skills\r\n5. Pseudo +#% total Resistance\r\n\r\n**Optional:**\r\n1. Gain #% of maximum Life as Extra maximum Energy Shield\r\n2. #% increased Armour Break taken\r\n3. # to Intelligence"
+     },
+     {
+      "slot": "Trinket1",
+      "raw": "Trinket1",
+      "x": 2,
+      "y": 0,
+      "levels": [
+       95,
+       100
+      ],
+      "unique": "Sanguis Heroum",
+      "text": "Staunching Charm"
+     },
+     {
+      "slot": "Flask 2",
+      "raw": "Flask1",
+      "x": 1,
+      "y": 0,
+      "levels": [
+       95,
+       100
+      ],
+      "unique": "Lavianga's Spirits",
+      "text": "Gargantuan Mana Flask\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. This Flask cannot be Used but applies its Effect constantly (local)\r\n2. (70-80)% reduced Amount Recovered (local)"
+     },
+     {
+      "slot": "Trinket1",
+      "raw": "Trinket1",
+      "x": 3,
+      "y": 0,
+      "levels": [
+       95,
+       100
+      ],
+      "unique": "",
+      "text": "Dousing Charm\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. Gains # Charges per Second (local)\r\n2. Creates Consecrated Ground on use (local)"
+     },
+     {
+      "slot": "Trinket1",
+      "raw": "Trinket1",
+      "x": 4,
+      "y": 0,
+      "levels": [
+       95,
+       100
+      ],
+      "unique": "Nascent Hope",
+      "text": "Thawing Charm\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. (20-25)% Chance to gain a charge when you kill an enemy\r\n2. Energy Shield Recharge starts on use (local)"
+     },
+     {
+      "slot": "Flask 1",
+      "raw": "Flask1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       95,
+       100
+      ],
+      "unique": "",
+      "text": "Ultimate Life Flask\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. Gains # Charges per Second (local)\r\n2. #% increased Recovery rate (local)"
+     },
+     {
+      "slot": "Amulet",
+      "raw": "Amulet1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       95,
+       100
+      ],
+      "unique": "",
+      "text": "Solar Amulet\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. 3 to Level of all Minion Skills\r\n2. # to Spirit\r\n3. #% increased maximum Energy Shield\r\n4. # to all Attributes\r\n\r\n**Optional:**\r\n1. Pseudo +#% total Resistance\r\n2. #% to Quality of all Skills"
+     }
+    ],
+    "passives": {
+     "95": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #21**\r\n- *Next node: Minion Damage*"
+     },
+     "116": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #87**\r\n- *Next node: [Jewel] Socket*"
+     },
+     "229": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #54**\r\n- *Next node: Heavy Buffer*"
+     },
+     "517": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #99**\r\n- *Next node: Attribute*"
+     },
+     "752": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #114**\r\n- *Next node: Expendable Army*"
+     },
+     "1433": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #20**\r\n- *Next node: Minion Damage*\r\n\r\n**Option:**\r\n{{color:#a2cffb|Attribute}} is recommended"
+     },
+     "1755": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #3**\r\n- *Next node: Spell Damage*"
+     },
+     "1823": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #110**\r\n- *Next node: Attribute*"
+     },
+     "1928": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #24**\r\n- *Next node: Minion Damage*"
+     },
+     "2254": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #76**\r\n- *Next node: Stun and Ailment Threshold from Energy Shield*"
+     },
+     "3215": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #82**\r\n- *Next node: Life*"
+     },
+     "3242": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #15**\r\n- *Next node: Open Mind*"
+     },
+     "3443": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #48**\r\n- *Next node: Relentless Fallen*"
+     },
+     "3823": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #8**\r\n- *Next node: Attribute ({{color:#a2cffb|Attribute}})*"
+     },
+     "4061": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #98**\r\n- *Next node: Stun and Ailment Threshold from Energy Shield*"
+     },
+     "4140": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #62**\r\n- *Next node: Sentinels*"
+     },
+     "4725": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #63**\r\n- *Next node: Sentinels*"
+     },
+     "4739": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #1**\r\n- *Next node: Spell Damage*"
+     },
+     "4931": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #123**\r\n- *Next node: Armour and Energy Shield*"
+     },
+     "6006": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #72**\r\n- *Next node: Energy Shield*"
+     },
+     "6715": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #86**\r\n- *Next node: Insightfulness*"
+     },
+     "7424": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #56**\r\n- *Next node: Attribute ({{color:#a2cffb|Attribute}})*"
+     },
+     "7793": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #83**\r\n- *Next node: Altered Flesh*"
+     },
+     "7960": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #105**\r\n- *Next node: Shield Block*"
+     },
+     "8616": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #13**\r\n- *Next node: Attribute ({{color:#a2cffb|Attribute}})*\r\n\r\n**Option:**\r\n{{color:#c8676e|Attribute}} is recommended"
+     },
+     "8737": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #22**\r\n- *Next node: Minion Attack and Cast Speed*"
+     },
+     "8854": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #107**\r\n- *Next node: Beidat's Will*"
+     },
+     "8983": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #36**\r\n- *Next node: Minion Damage*"
+     },
+     "9065": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #113**\r\n- *Next node: Minion Damage and Duration*"
+     },
+     "9642": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #78**\r\n- *Next node: Attribute*"
+     },
+     "10320": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #46**\r\n- *Next node: Minion Revive Speed*"
+     },
+     "10742": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #126**\r\n- *Next node: Minion Revive Speed*"
+     },
+     "11048": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #120**\r\n- *Next node: Energy Shield Delay*"
+     },
+     "11672": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #79**\r\n- *Next node: Energy Shield*"
+     },
+     "11679": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #89**\r\n- *Next node: Attribute ({{color:#c8676e|Attribute}})*\r\n\r\n**Option:**\r\n{{color:#a2cffb|Attribute}} is recommended"
+     },
+     "13174": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #26**\r\n- *Next node: Armour and Energy Shield*"
+     },
+     "13537": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #130**\r\n- *Next node: Energy Shield*"
+     },
+     "13769": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #75**\r\n- *Next node: Pure Energy*"
+     },
+     "14342": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #124**\r\n- *Next node: Fortified Aegis*"
+     },
+     "14439": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #27**\r\n- *Next node: Armour and Energy Shield*"
+     },
+     "14543": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #12**\r\n- *Next node: Attribute ({{color:#c8676e|Attribute}})*\r\n\r\n**Option:**\r\n{{color:#86bda3|Attribute}} is recommended"
+     },
+     "14548": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #47**\r\n- *Next node: Minion Damage*"
+     },
+     "14666": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #77**\r\n- *Next node: Dampening Shield*"
+     },
+     "15358": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #45**\r\n- *Next node: Minion Revive Speed*"
+     },
+     "15408": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #131**\r\n- *Next node: Energy Shield*"
+     },
+     "15782": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #57**\r\n- *Next node: Presence Area*\r\n\r\n**Option:**\r\n{{color:#a2cffb|Attribute}} is recommended"
+     },
+     "15885": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #90**\r\n- *Next node: Minion Damage*\r\n\r\n**Option:**\r\n{{color:#c8676e|Attribute}} is recommended"
+     },
+     "17229": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #66**\r\n- *Next node: Sentinels*"
+     },
+     "17501": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #92**\r\n- *Next node: Minion Damage*"
+     },
+     "18348": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #84**\r\n- *Next node: Energy Shield and Mana Regeneration*"
+     },
+     "18746": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #106**\r\n- *Next node: Life*"
+     },
+     "18845": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #2**\r\n- *Next node: Spell Damage*"
+     },
+     "19006": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #102**\r\n- *Next node: Minion Damage and Life*"
+     },
+     "21404": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #122**\r\n- *Next node: Dependable Ward*"
+     },
+     "22314": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #6**\r\n- *Next node: Elemental Damage*"
+     },
+     "22783": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #91**\r\n- *Next node: Minion Damage*"
+     },
+     "22821": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #7**\r\n- *Next node: Elemental Force*"
+     },
+     "23078": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #70**\r\n- *Next node: Attribute*"
+     },
+     "23382": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #53**\r\n- *Next node: Minion Damage and Life*"
+     },
+     "23880": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #25**\r\n- *Next node: Vassal of K'Tash*"
+     },
+     "23940": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #125**\r\n- *Next node: Minion Revive Speed*"
+     },
+     "24039": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #41**\r\n- *Next node: Life*"
+     },
+     "25363": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #118**\r\n- *Next node: Hallowed*"
+     },
+     "27491": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #55**\r\n- *Next node: Energy Shield*"
+     },
+     "28544": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #88**\r\n- *Next node: Attribute ({{color:#a2cffb|Attribute}})*"
+     },
+     "29123": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #104**\r\n- *Next node: [Jewel] Socket*"
+     },
+     "29432": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #97**\r\n- *Next node: Energy Shield*"
+     },
+     "31238": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #31**\r\n- *Next node: Attribute ({{color:#a2cffb|Attribute}})*\r\n\r\n**Option:**\r\n{{color:#c8676e|Attribute}} is recommended"
+     },
+     "32474": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #29**\r\n- *Next node: Armour and Energy Shield*"
+     },
+     "33240": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #40**\r\n- *Next node: Beidat's Hand*"
+     },
+     "33612": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #37**\r\n- *Next node: Minion Damage*"
+     },
+     "33722": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #112**\r\n- *Next node: Minion Damage*"
+     },
+     "34006": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #132**"
+     },
+     "34493": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #65**\r\n- *Next node: Silent Guardian*"
+     },
+     "34531": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #119**\r\n- *Next node: Minion Damage and Duration*"
+     },
+     "36507": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #96**\r\n- *Next node: Energy Shield*"
+     },
+     "36994": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #17**\r\n- *Next node: Mind Over Matter*"
+     },
+     "37594": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #35**\r\n- *Next node: Minion Damage*"
+     },
+     "38105": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #73**\r\n- *Next node: Enhanced Barrier*"
+     },
+     "39037": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #9**\r\n- *Next node: Mana Blessing*\r\n\r\n**Option:**\r\n{{color:#a2cffb|Attribute}} is recommended"
+     },
+     "39461": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #103**\r\n- *Next node: [Jewel] Socket*"
+     },
+     "40200": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #38**\r\n- *Next node: Minion Damage*"
+     },
+     "40783": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #44**\r\n- *Next node: Minion Life and Minion Revive Speed*"
+     },
+     "41372": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #85**\r\n- *Next node: Energy Shield and Mana Regeneration*"
+     },
+     "41965": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #4**\r\n- *Next node: Raw Power*"
+     },
+     "41991": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #127**\r\n- *Next node: Crystalline Flesh*"
+     },
+     "42825": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #121**\r\n- *Next node: Energy Shield Delay*"
+     },
+     "44299": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #74**\r\n- *Next node: Mana Regeneration*"
+     },
+     "44495": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #33**\r\n- *Next node: Attribute*"
+     },
+     "44733": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #19**\r\n- *Next node: Attribute ({{color:#a2cffb|Attribute}})*"
+     },
+     "45918": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #18**\r\n- *Next node: Attribute*"
+     },
+     "46016": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #42**\r\n- *Next node: Attribute*"
+     },
+     "46384": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #109**\r\n- *Next node: Illuminated Crown*"
+     },
+     "46644": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #108**\r\n- *Next node: Wide Barrier*"
+     },
+     "46819": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #14**\r\n- *Next node: Mana Regeneration*\r\n\r\n**Option:**\r\n{{color:#a2cffb|Attribute}} is recommended"
+     },
+     "47155": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #52**\r\n- *Next node: Attribute*"
+     },
+     "47168": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #71**\r\n- *Next node: Energy Shield*"
+     },
+     "47420": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #115**\r\n- *Next node: Minion Damage*"
+     },
+     "47931": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #111**\r\n- *Next node: Attribute*"
+     },
+     "48030": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #80**\r\n- *Next node: Energy Shield*"
+     },
+     "48552": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #32**\r\n- *Next node: Attribute*\r\n\r\n**Option:**\r\n{{color:#a2cffb|Attribute}} is recommended"
+     },
+     "48565": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #68**\r\n- *Next node: Sentinels*"
+     },
+     "49256": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #28**\r\n- *Next node: Attribute*"
+     },
+     "49455": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #129**\r\n- *Next node: Energy Shield*"
+     },
+     "49512": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #11**\r\n- *Next node: Attribute ({{color:#86bda3|Attribute}})*\r\n\r\n**Option:**\r\n{{color:#c8676e|Attribute}} is recommended"
+     },
+     "49593": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #64**\r\n- *Next node: Sentinels*"
+     },
+     "50104": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #34**\r\n- *Next node: Minion Damage*"
+     },
+     "51184": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #5**\r\n- *Next node: Elemental Damage*"
+     },
+     "52676": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #117**\r\n- *Next node: Stun and Ailment Threshold from Energy Shield*"
+     },
+     "53675": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #58**\r\n- *Next node: Presence Area*"
+     },
+     "54036": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #93**\r\n- *Next node: Minion Life and Chaos Resistance*"
+     },
+     "54453": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #101**\r\n- *Next node: Minion Damage and Life*"
+     },
+     "54632": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #95**\r\n- *Next node: Vile Mending*"
+     },
+     "54814": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #60**\r\n- *Next node: Attribute*"
+     },
+     "54964": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #69**\r\n- *Next node: Holy Protector*"
+     },
+     "55180": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #49**\r\n- *Next node: Necrotised Flesh*"
+     },
+     "55888": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #30**\r\n- *Next node: Attribute ({{color:#c8676e|Attribute}})*"
+     },
+     "56284": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #23**\r\n- *Next node: Minion Attack and Cast Speed*"
+     },
+     "56956": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #94**\r\n- *Next node: Minion Life and Chaos Resistance*"
+     },
+     "57710": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #43**\r\n- *Next node: Attribute*"
+     },
+     "59093": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #61**\r\n- *Next node: Attribute*"
+     },
+     "59498": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #59**\r\n- *Next node: Profane Commander*"
+     },
+     "59541": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #50**\r\n- *Next node: Minion Damage*"
+     },
+     "59636": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #16**\r\n- *Next node: Energy Shield*"
+     },
+     "61026": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #128**\r\n- *Next node: Energy Shield*"
+     },
+     "61027": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #10**\r\n- *Next node: Attribute ({{color:#c8676e|Attribute}})*"
+     },
+     "61042": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #100**\r\n- *Next node: Minion Damage and Life*"
+     },
+     "61842": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #39**\r\n- *Next node: Lord of Horrors*"
+     },
+     "62436": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #81**\r\n- *Next node: Melding*"
+     },
+     "63545": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #51**\r\n- *Next node: Minion Damage*"
+     },
+     "64653": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #116**\r\n- *Next node: Minion Duration*"
+     },
+     "65328": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #67**\r\n- *Next node: Bringer of Order*"
+     }
+    }
+   },
+   "bpMissing": 0,
+   "slotHints": {
+    "Body Armour": {
+     "name": "Corvus Mantle (Str/Int Base)",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. # to Spirit\n2. #% increased Armour and Energy Shield (local)\n3. # to maximum Energy Shield (local)\n4. #% increased Spirit Reservation Efficiency of Skills\n5. Pseudo +#% total Resistance\nOptional:\n1. Gain #% of maximum Life as Extra maximum Energy Shield\n2. #% increased Armour Break taken\n3. # to Intelligence"
+    },
+    "Weapon 1": {
+     "name": "Rattling Sceptre",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. 4 to Level of all Minion Skills\n2. #% increased Spirit (local)\n3. Allies in your Presence deal #% increased Damage\nOptional:\n1. Allies in your Presence have #% increased Cast Speed\n2. #% increased Presence Area of Effect\n3. Allies in your Presence have #% to all Elemental Resistances"
+    },
+    "Helmet": {
+     "name": "Kamasan Tiara (Int Base)",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. 2 to Level of all Minion Skills\nOptional:\n1. Pseudo +#% total Resistance\n2. #% increased Energy Shield (local)\n3. # to maximum Energy Shield (local)\n4. # to maximum Life\n5. # to Intelligence\n6. #% increased Spirit Reservation Efficiency of Skills"
+    },
+    "Offhand 1": {
+     "name": "Prism Guardian",
+     "text": "Intricate Crest Shield (Str/Int Base)\nStat Priority\n-------------------\n1. +(39-61) to Spirit\n2. +(8-24)% to all Elemental Resistances\n3. +(16-37) to Dexterity"
+    },
+    "Amulet": {
+     "name": "Solar Amulet",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. 3 to Level of all Minion Skills\n2. # to Spirit\n3. #% increased maximum Energy Shield\n4. # to all Attributes\nOptional:\n1. Pseudo +#% total Resistance\n2. #% to Quality of all Skills"
+    },
+    "Ring 1": {
+     "name": "Topaz Ring",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. Minions deal #% increased Damage\n2. Pseudo +#% total Resistance\n3. # to maximum Life\nOptional:\n1. Minions have #% increased Attack and Cast Speed\n2. Minions have #% to all Elemental Resistances"
+    },
+    "Ring 2": {
+     "name": "Sapphire Ring",
+     "text": "Stat Priority\n-------------------\n1. Enemies in your Presence Gain #% of Damage as Extra Chaos Damage\n2. Allies in your Presence Gain #% of Damage as Extra Chaos Damage"
+    },
+    "Gloves": {
+     "name": "Vaal Gloves (Int Base)",
+     "text": "Stat Priority\n-------------------\n1. Pseudo +#% total Resistance\n2. # to maximum Energy Shield (local)\n3. #% increased Energy Shield (local)\n4. # to maximum Life\n5. Pseudo +# total Attributes"
+    },
+    "Boots": {
+     "name": "Bones of Ullr",
+     "text": "Runemastered Lattice Sandals (Int Base)\nStat Priority\n-------------------\nRequired:\n1. (16-37)% increased Reservation Efficiency of Skills which create Undead Minions"
+    },
+    "Flask 1": {
+     "name": "Ultimate Life Flask",
+     "text": "Stat Priority\n-------------------\n1. Gains # Charges per Second (local)\n2. #% increased Recovery rate (local)"
+    },
+    "Flask 2": {
+     "name": "Lavianga's Spirits",
+     "text": "Gargantuan Mana Flask\nStat Priority\n-------------------\n1. This Flask cannot be Used but applies its Effect constantly (local)\n2. (70-80)% reduced Amount Recovered (local)"
+    },
+    "Weapon 2": {
+     "name": "Rattling Sceptre",
+     "text": "Stat Priority\n-------------------\n1. #% increased Spirit (local)\n2. Allies in your Presence deal #% increased Damage\n3. Allies in your Presence have #% increased Attack Speed\n4. # to Level of all Minion Skills\n5. #% increased Presence Area of Effect"
+    },
+    "Offhand 2": {
+     "name": "Prism Guardian",
+     "text": "Intricate Crest Shield (Str/Int Base)\nStat Priority\n-------------------\nRequired:\n1. 2 to Level of all Minion Skills\n2. #% increased Energy Shield (local)\n3. # to maximum Energy Shield (local)\nOptional:\n1. Pseudo +#% total Resistance\n2. # to Intelligence"
+    },
+    "Belt": {
+     "name": "Linen Belt",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. Minions have #% Surpassing chance to fire an additional Projectile\n2. Pseudo +#% total Resistance\n3. # to maximum Life\n4. Minions have #% increased maximum Life\nOptional:\n1. #% chance to gain Archon of Undeath when you create an Offering\n2. #% increased Reservation Efficiency of Minion Skills\n3. # to maximum Mana\n4. #% increased Mana Recovery from Flasks\n5. # to Strength"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,2084 @@
+{
+ "title": "Galvanic Rounds Deadeye (final)",
+ "author": {
+  "name": "Legi",
+  "link": "https://maxroll.gg/poe2/planner/k27tan0j"
+ },
+ "rights": "permission",
+ "permission": "Builds taken from the author guide on Maxroll; the project owner confirmed that use is allowed.",
+ "about": "Crossbow Deadeye built on lightning bolts: swap between Galvanic Rounds, Stormblast Bolts and Shockburst Shards. Herald of Thunder explodes shocked kills, the talisman off-hand gives Pounce and Rend. Defence is Energy Shield plus Evasion with deflection capped.",
+ "stage": [
+  "endgame"
+ ],
+ "patch": "1.0.1",
+ "source": "https://maxroll.gg/poe2/planner/k27tan0j",
+ "build": {
+  "format": "poe2helper-build",
+  "version": 1,
+  "patch": "1.0.1.2.2",
+  "build": {
+   "name": "Galvanic Rounds Deadeye Build Guide - Aspirational",
+   "group": "foreign",
+   "cls": "",
+   "link": "https://maxroll.gg/poe2/planner/k27tan0j",
+   "gems": "Galvanic Rounds + Innervate + Elemental Armament II + Heavy Projectiles II + Dominus' Grasp + Rigwald's Ferocity\nShockburst Shards + Fork + Elemental Armament II + Elemental Focus + Heavy Projectiles II + Deliberation\nStormblast Bolts + Elemental Armament II + Concentrated Area + Heavy Projectiles II + Deliberation + Close Combat II\nPounce + Rapid Attacks II + Cooldown Recovery II + Holy Descent + Opening Move\nDevour + Thrill of the Kill II + Prolonged Duration II + Holy Descent + Rapid Attacks II\nRend + Prolonged Duration II + Heightened Charges + Heightened Accuracy II + Rapid Attacks II + Cadence\nWind Dancer + Knockback + Maim + Magnified Area II\nGhost Dance + Cooldown Recovery II + Precision I + Clarity II + Her Declaration + Dialla's Desire\nEternal Rage + Uhtred's Exodus\nHerald of Thunder + Elemental Armament II + Elemental Focus + Magnified Area II + Lightning Attunement + Elemental Penetration\nMirage Deadeye + Prolonged Duration II + Cooldown Recovery II + Magnified Area II + Maim\nWar Banner + Magnified Area II + Prolonged Duration II + Glorious Carnage + Daresso's Passion",
+   "notes": "Crossbow Deadeye built on lightning bolts: swap between Galvanic Rounds, Stormblast Bolts and Shockburst Shards. Herald of Thunder explodes shocked kills, the talisman off-hand gives Pounce and Rend. Defence is Energy Shield plus Evasion with deflection capped.",
+   "items": {},
+   "stages": [],
+   "tree": {
+    "cls": 1,
+    "asc": "Deadeye",
+    "nodes": [
+     "56651",
+     "35234",
+     "28992",
+     "22795",
+     "42781",
+     "55429",
+     "22049",
+     "60505",
+     "28050",
+     "61461",
+     "42416",
+     "21280",
+     "30047",
+     "18882",
+     "26786",
+     "30820",
+     "25170",
+     "19442",
+     "42250",
+     "16484",
+     "18923",
+     "24922",
+     "34201",
+     "30905",
+     "64140",
+     "39723",
+     "5817",
+     "51336",
+     "53965",
+     "12337",
+     "5295",
+     "5961",
+     "54675",
+     "58814",
+     "55802",
+     "3717",
+     "19998",
+     "44430",
+     "7062",
+     "54127",
+     "65009",
+     "45712",
+     "33729",
+     "44204",
+     "12611",
+     "31683",
+     "16680",
+     "48137",
+     "33887",
+     "30082",
+     "53683",
+     "37691",
+     "56453",
+     "20952",
+     "28142",
+     "46961",
+     "5191",
+     "23702",
+     "63445",
+     "43562",
+     "25619",
+     "29517",
+     "32701",
+     "26598",
+     "18548",
+     "35660",
+     "54176",
+     "55463",
+     "27875",
+     "23905",
+     "1953",
+     "40480",
+     "3985",
+     "21746",
+     "43691",
+     "24647",
+     "56045",
+     "34233",
+     "14725",
+     "49220",
+     "12451",
+     "33751",
+     "8810",
+     "43877",
+     "51522",
+     "56493",
+     "63888",
+     "9275",
+     "5704",
+     "62166",
+     "19337",
+     "18818",
+     "49461",
+     "11315",
+     "48846",
+     "44566",
+     "244",
+     "63731",
+     "37767",
+     "9020",
+     "17077",
+     "51463",
+     "4364",
+     "23736",
+     "36114",
+     "23360",
+     "53566",
+     "21336",
+     "62984",
+     "15975",
+     "48198",
+     "46854",
+     "12033",
+     "33366",
+     "10944",
+     "55193",
+     "41877",
+     "12078",
+     "53771",
+     "52361",
+     "26107",
+     "15438",
+     "62841",
+     "53941",
+     "65437",
+     "63064",
+     "30634",
+     "33463",
+     "58593",
+     "18314",
+     "60239",
+     "49356",
+     "26556",
+     "59657",
+     "42078",
+     "3987",
+     "30",
+     "17367",
+     "12761",
+     "12249",
+     "19156",
+     "24958",
+     "9050",
+     "50635",
+     "25971",
+     "11604",
+     "17088",
+     "42750",
+     "29408",
+     "31888",
+     "34300",
+     "32671",
+     "56325",
+     "48585",
+     "20831"
+    ],
+    "total": 0,
+    "ws": {
+     "244": 2,
+     "3985": 2,
+     "4364": 2,
+     "5191": 1,
+     "5704": 1,
+     "8810": 1,
+     "9020": 2,
+     "9275": 1,
+     "11315": 2,
+     "12451": 1,
+     "16680": 2,
+     "17077": 2,
+     "18818": 1,
+     "19337": 1,
+     "20952": 1,
+     "23360": 2,
+     "23702": 1,
+     "23736": 2,
+     "25619": 1,
+     "28142": 1,
+     "30082": 2,
+     "33751": 1,
+     "33887": 2,
+     "36114": 2,
+     "37691": 2,
+     "37767": 2,
+     "40480": 1,
+     "43562": 1,
+     "43877": 1,
+     "44566": 2,
+     "46961": 1,
+     "48137": 2,
+     "48846": 2,
+     "49461": 1,
+     "51463": 2,
+     "51522": 1,
+     "53566": 2,
+     "53683": 2,
+     "56453": 2,
+     "56493": 1,
+     "62166": 1,
+     "63445": 1,
+     "63731": 2,
+     "63888": 1
+    }
+   },
+   "source": "bp",
+   "author": "Legi",
+   "plan": {
+    "skills": [
+     {
+      "gem": "Galvanic Rounds",
+      "levels": [
+       92,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Innervate",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Elemental Armament II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Heavy Projectiles II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Dominus' Grasp",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rigwald's Ferocity",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Shockburst Shards",
+      "levels": [
+       92,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Fork",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Elemental Armament II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Elemental Focus",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Heavy Projectiles II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Deliberation",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Stormblast Bolts",
+      "levels": [
+       92,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Elemental Armament II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Concentrated Area",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Heavy Projectiles II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Deliberation",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Close Combat II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Pounce",
+      "levels": [
+       92,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Rapid Attacks II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Cooldown Recovery II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Holy Descent",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Opening Move",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Devour",
+      "levels": [
+       92,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Thrill of the Kill II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Prolonged Duration II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Holy Descent",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rapid Attacks II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Rend",
+      "levels": [
+       92,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Prolonged Duration II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Heightened Charges",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Heightened Accuracy II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Rapid Attacks II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Cadence",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Wind Dancer",
+      "levels": [
+       92,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Knockback",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Maim",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Magnified Area II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Ghost Dance",
+      "levels": [
+       92,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Cooldown Recovery II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Precision I",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Clarity II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Her Declaration",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Dialla's Desire",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Eternal Rage",
+      "levels": [
+       92,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Uhtred's Exodus",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Herald of Thunder",
+      "levels": [
+       92,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Elemental Armament II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Elemental Focus",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Magnified Area II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Lightning Attunement",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Elemental Penetration",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "Mirage Deadeye",
+      "levels": [
+       92,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Prolonged Duration II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Cooldown Recovery II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Magnified Area II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Maim",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     },
+     {
+      "gem": "War Banner",
+      "levels": [
+       92,
+       100
+      ],
+      "note": "",
+      "supports": [
+       {
+        "gem": "Magnified Area II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Prolonged Duration II",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Glorious Carnage",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       },
+       {
+        "gem": "Daresso's Passion",
+        "levels": [
+         92,
+         100
+        ],
+        "note": ""
+       }
+      ]
+     }
+    ],
+    "slots": [
+     {
+      "slot": "Weapon 2",
+      "raw": "Weapon2",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "",
+      "text": "Intricate Crossbow (Str/Dex Base)\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. 169% increased Physical Damage (local)\r\n2. Adds # to # Physical Damage (local)\r\n3. Attacks Chain 5 additional times\r\n4. 3 to Level of all Projectile Skills\r\n\r\n**Optional:**\r\n1. Adds # to # Lightning Damage (local)\r\n2. Loads 2 additional bolts\r\n3. 15 to Level of all Attack Skills"
+     },
+     {
+      "slot": "Helmet",
+      "raw": "Helm1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "",
+      "text": "{{color:#a2cffb|**Ancestral Tiara (Int Base)**}}\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. Allocates 1\r\n2. 70 to maximum Energy Shield (local)\r\n3. 120% increased Energy Shield (local)\r\n4. 34 to Intelligence\r\n5. Pseudo +40% total Elemental Resistance\r\n\r\n**Optional:**\r\n1. #% to Chaos Resistance"
+     },
+     {
+      "slot": "Amulet",
+      "raw": "Amulet1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "",
+      "text": "Absent Amulet\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. 50 to Spirit\r\n2. 3 to Level of all Projectile Skills\r\n3. Allocates #\r\n4. #% increased Global Armour, Evasion and Energy Shield\r\n\r\n**Optional:**\r\n1. 5% to Quality of all Skills\r\n2. Pseudo +18% total to all Elemental Resistances"
+     },
+     {
+      "slot": "Body Armour",
+      "raw": "BodyArmour1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "",
+      "text": "Assassin Garb (Dex/Int Base)\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. 100% increased Evasion and Energy Shield (local)\r\n2. # to Evasion Rating (local)\r\n3. # to maximum Energy Shield (local)\r\n4. Pseudo +40% total Elemental Resistance\r\n5. Gain Deflection Rating equal to 23% of Evasion Rating"
+     },
+     {
+      "slot": "Ring 2",
+      "raw": "Ring2",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "",
+      "text": "Gold Ring\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. Adds # to # Lightning damage to Attacks\r\n2. Adds # to # Physical Damage to Attacks\r\n3. 15% to all Elemental Resistances\r\n\r\n**Optional:**\r\n1. Adds # to # Fire damage to Attacks\r\n2. Adds # to # Cold damage to Attacks\r\n3. #% increased Rarity of Items found\r\n4. -3% increased Attack Speed\r\n5. #% to Chaos Resistance"
+     },
+     {
+      "slot": "Ring 1",
+      "raw": "Ring1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "Kalandra's Touch",
+      "text": "Ring\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. Reflects opposite Ring (local)"
+     },
+     {
+      "slot": "Belt",
+      "raw": "Belt1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "Mageblood",
+      "text": "Utility Belt\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. Legacy of <Mage's Legacy> (local)\r\n2. Legacy of <Mage's Legacy> (local)\r\n3. Legacy of <Mage's Legacy> (local)\r\n4. Legacy of <Mage's Legacy> (local)\r\n\r\n**Optional:**\r\n1. All Mage's Legacies have (25-50)% increased effect per duplicate Mage's Legacy you have (local)"
+     },
+     {
+      "slot": "Boots",
+      "raw": "Boots1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "",
+      "text": "{{color:#a2cffb|**Sekhema Sandals (Int Base)**}}\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. Immune to Chill\r\n2. 30% increased Movement Speed\r\n3. 55 to maximum Energy Shield (local)\r\n4. 95% increased Energy Shield (local)\r\n\r\n**Optional:**\r\n1. Pseudo +40% total Elemental Resistance\r\n2. 20% to Chaos Resistance"
+     },
+     {
+      "slot": "Gloves",
+      "raw": "Gloves1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "",
+      "text": "Secured Wraps (Dex/Int Base)\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. Adds # to # Lightning damage to Attacks\r\n2. # to Level of all Projectile Skills\r\n3. #% Surpassing chance to fire an additional Projectile\r\n\r\n**Optional:**\r\n1. 140 to maximum Life\r\n2. 15% increased Attack Speed\r\n3. 26% increased Projectile Damage\r\n4. Pseudo +-1% total Elemental Resistance\r\n5. Adds 29 to # Cold damage to Attacks\r\n6. Gain Deflection Rating equal to 23% of Evasion Rating"
+     },
+     {
+      "slot": "Flask 1",
+      "raw": "Flask1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "",
+      "text": "Ultimate Life Flask\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. #% increased Amount Recovered (local)\r\n2. #% increased Charges per use (local)"
+     },
+     {
+      "slot": "Trinket1",
+      "raw": "Trinket1",
+      "x": 2,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "Rite of Passage",
+      "text": "Golden Charm\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. Possessed by Spirit Of The Cat for (10-20) seconds on use (local)\r\n2. Possessed by Spirit Of The Stag for (10-20) seconds on use (local)"
+     },
+     {
+      "slot": "Trinket1",
+      "raw": "Trinket1",
+      "x": 4,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "",
+      "text": "Dousing Charm\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. #% increased Duration (local)\r\n2. #% increased Charges gained (local)"
+     },
+     {
+      "slot": "Weapon 1",
+      "raw": "Weapon1",
+      "x": 0,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "",
+      "text": "Fungal Talisman (Str/Int Base)\r\n\r\n**Stat Priority**\r\n-------------------\r\n**Required:**\r\n1. 30% increased Attack Speed (local)\r\n2. 8% increased Spirit Reservation Efficiency of Skills"
+     },
+     {
+      "slot": "Trinket1",
+      "raw": "Trinket1",
+      "x": 3,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "Nascent Hope",
+      "text": "Thawing Charm\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. (20-25)% Chance to gain a charge when you kill an enemy\r\n2. Energy Shield Recharge starts on use (local)"
+     },
+     {
+      "slot": "Flask 2",
+      "raw": "Flask1",
+      "x": 1,
+      "y": 0,
+      "levels": [
+       92,
+       100
+      ],
+      "unique": "",
+      "text": "Ultimate Mana Flask\r\n\r\n**Stat Priority**\r\n-------------------\r\n1. This Flask cannot be Used but applies its Effect constantly (local)\r\n2. #% increased Amount Recovered (local)"
+     }
+    ],
+    "passives": {
+     "30": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #93**\r\n- *Next node: Evasion and Energy Shield*"
+     },
+     "244": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #12 (Weapon Set 2)**\r\n- *Next node: Attack Damage*"
+     },
+     "1953": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #56**\r\n- *Next node: Attribute*"
+     },
+     "3717": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #36**\r\n- *Next node: Crossbow Damage*"
+     },
+     "3985": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #8 (Weapon Set 2)**\r\n- *Next node: Lightning Damage*"
+     },
+     "3987": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #92**\r\n- *Next node: Gathering Winds*"
+     },
+     "4364": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #18 (Weapon Set 2)**\r\n- *Next node: Spray and Pray*"
+     },
+     "5191": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #4 (Weapon Set 1)**\r\n- *Next node: Attack Speed*"
+     },
+     "5295": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #31**\r\n- *Next node: Lightning Damage*"
+     },
+     "5704": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #18 (Weapon Set 1)**\r\n- *Next node: Accuracy and Attack Speed*"
+     },
+     "5817": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #27**\r\n- *Next node: Elemental Attack Damage*"
+     },
+     "5961": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #32**\r\n- *Next node: Lightning Damage*"
+     },
+     "7062": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #39**\r\n- *Next node: [Jewel] Socket*"
+     },
+     "8810": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #12 (Weapon Set 1)**\r\n- *Next node: Attack Speed*"
+     },
+     "9020": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #15 (Weapon Set 2)**\r\n- *Next node: Attack Damage while Moving*"
+     },
+     "9050": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #99**\r\n- *Next node: Attack Speed*"
+     },
+     "9275": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #17 (Weapon Set 1)**\r\n- *Next node: Accuracy and Attack Speed*"
+     },
+     "10944": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #71**\r\n- *Next node: Subterfuge Mask*"
+     },
+     "11315": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #9 (Weapon Set 2)**\r\n- *Next node: Lightning Damage*"
+     },
+     "11604": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #102**\r\n- *Next node: Attribute ({{color:#c8676e|Attribute}})*\r\n\r\n**Option:**\r\n{{color:#c8676e|Attribute}} is recommended"
+     },
+     "12033": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #69**\r\n- *Next node: Evasion and Energy Shield*"
+     },
+     "12078": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #74**\r\n- *Next node: Projectile Damage*"
+     },
+     "12249": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #96**\r\n- *Next node: Immaterial*"
+     },
+     "12337": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #30**\r\n- *Next node: Lightning Penetration*"
+     },
+     "12451": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #10 (Weapon Set 1)**\r\n- *Next node: Cooldown Recovery Rate*"
+     },
+     "12611": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #45**\r\n- *Next node: [Jewel] Socket*"
+     },
+     "12761": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #95**\r\n- *Next node: Evasion and Energy Shield*"
+     },
+     "14725": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #62**\r\n- *Next node: Flow Like Water*"
+     },
+     "15438": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #78**\r\n- *Next node: Evasion and Energy Shield*"
+     },
+     "15975": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #66**\r\n- *Next node: Step Like Mist*"
+     },
+     "16484": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #20**\r\n- *Next node: Attribute*"
+     },
+     "16680": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #1 (Weapon Set 2)**\r\n- *Next node: Crossbow Reload Speed*"
+     },
+     "17077": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #16 (Weapon Set 2)**\r\n- *Next node: Attack Damage while Moving*"
+     },
+     "17088": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #103**\r\n- *Next node: Attack Damage*\r\n\r\n**Option:**\r\n{{color:#c8676e|Attribute}} is recommended"
+     },
+     "17367": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #94**\r\n- *Next node: Evasion and Energy Shield*"
+     },
+     "18314": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #86**\r\n- *Next node: Evasion and Energy Shield*"
+     },
+     "18548": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #50**\r\n- *Next node: Attack Speed*"
+     },
+     "18818": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #21 (Weapon Set 1)**\r\n- *Next node: Attack Speed*"
+     },
+     "18882": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #14**\r\n- *Next node: Attribute*"
+     },
+     "18923": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #21**\r\n- *Next node: Attribute*"
+     },
+     "19156": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #97**\r\n- *Next node: Attribute*"
+     },
+     "19337": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #20 (Weapon Set 1)**\r\n- *Next node: Attack Damage and Speed*"
+     },
+     "19442": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #18**\r\n- *Next node: Attribute ({{color:#86bda3|Attribute}})*"
+     },
+     "19998": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #37**\r\n- *Next node: Crossbow Damage*"
+     },
+     "20831": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #111**"
+     },
+     "20952": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #1 (Weapon Set 1)**\r\n- *Next node: Attack Speed and Companion Attack Speed*"
+     },
+     "21280": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #12**\r\n- *Next node: Attribute*"
+     },
+     "21336": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #64**\r\n- *Next node: Mindful Awareness*"
+     },
+     "21746": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #57**\r\n- *Next node: Attribute*"
+     },
+     "22049": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #7**\r\n- *Next node: Attribute ({{color:#a2cffb|Attribute}})*"
+     },
+     "22795": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #4**\r\n- *Next node: Clean Shot*"
+     },
+     "23360": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #21 (Weapon Set 2)**\r\n- *Next node: Run and Gun*"
+     },
+     "23702": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #5 (Weapon Set 1)**\r\n- *Next node: Attack Speed*"
+     },
+     "23736": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #19 (Weapon Set 2)**\r\n- *Next node: Attack Damage while Moving*"
+     },
+     "23905": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #55**\r\n- *Next node: Shock Effect*"
+     },
+     "24647": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #59**\r\n- *Next node: Attribute*"
+     },
+     "24922": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #22**\r\n- *Next node: Attribute*"
+     },
+     "24958": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #98**\r\n- *Next node: Attack Speed*"
+     },
+     "25170": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #17**\r\n- *Next node: Prolonged Assault*"
+     },
+     "25619": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #8 (Weapon Set 1)**\r\n- *Next node: Harmonic Generator*"
+     },
+     "25971": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #101**\r\n- *Next node: Attribute ({{color:#c8676e|Attribute}})*"
+     },
+     "26107": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #77**\r\n- *Next node: [Jewel] Socket*"
+     },
+     "26556": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #89**\r\n- *Next node: First Teachings of the Keeper*"
+     },
+     "26598": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #49**\r\n- *Next node: Attack Speed*\r\n\r\n**Option:**\r\n{{color:#a2cffb|Attribute}} is recommended"
+     },
+     "26786": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #15**\r\n- *Next node: Attack Damage and Skill Duration*"
+     },
+     "27875": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #54**\r\n- *Next node: Shock Effect*"
+     },
+     "28050": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #9**\r\n- *Next node: Projectile Speed*\r\n\r\n**Option:**\r\n{{color:#c8676e|Attribute}} is recommended"
+     },
+     "28142": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #2 (Weapon Set 1)**\r\n- *Next node: Attack Speed*"
+     },
+     "28992": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #3**\r\n- *Next node: Projectile Damage*"
+     },
+     "29408": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #105**\r\n- *Next node: Mana Cost Efficiency*"
+     },
+     "29517": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #47**\r\n- *Next node: Attribute ({{color:#a2cffb|Attribute}})*\r\n\r\n**Option:**\r\n{{color:#a2cffb|Attribute}} is recommended"
+     },
+     "30047": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #13**\r\n- *Next node: Attribute*"
+     },
+     "30082": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #4 (Weapon Set 2)**\r\n- *Next node: Efficient Loading*"
+     },
+     "30634": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #83**\r\n- *Next node: Attribute*"
+     },
+     "30820": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #16**\r\n- *Next node: Attack Damage and Skill Duration*"
+     },
+     "30905": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #24**\r\n- *Next node: Elemental Attack Damage*"
+     },
+     "31683": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #46**\r\n- *Next node: Attribute ({{color:#a2cffb|Attribute}})*"
+     },
+     "31888": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #106**\r\n- *Next node: Conservative Casting*"
+     },
+     "32671": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #108**\r\n- *Next node: Evasion and Reduced Movement Penalty*"
+     },
+     "32701": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #48**\r\n- *Next node: Attribute ({{color:#a2cffb|Attribute}})*\r\n\r\n**Option:**\r\n{{color:#a2cffb|Attribute}} is recommended"
+     },
+     "33366": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #70**\r\n- *Next node: Evasion and Energy Shield*"
+     },
+     "33463": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #84**\r\n- *Next node: Evasion and Energy Shield*"
+     },
+     "33729": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #43**\r\n- *Next node: Elemental Damage and Flammability Magnitude*"
+     },
+     "33751": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #11 (Weapon Set 1)**\r\n- *Next node: Multitasking*"
+     },
+     "33887": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #3 (Weapon Set 2)**\r\n- *Next node: Crossbow Reload Speed*"
+     },
+     "34201": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #23**\r\n- *Next node: Elemental Attack Damage*"
+     },
+     "34233": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #61**\r\n- *Next node: Skill Speed*"
+     },
+     "34300": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #107**\r\n- *Next node: [Jewel] Socket*"
+     },
+     "35234": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #2**\r\n- *Next node: Honed Instincts*"
+     },
+     "35660": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #51**\r\n- *Next node: Lightning Damage*"
+     },
+     "36114": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #20 (Weapon Set 2)**\r\n- *Next node: Reduced Movement Penalty and Attack Damage while Moving*"
+     },
+     "37691": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #6 (Weapon Set 2)**\r\n- *Next node: Killer Instinct*"
+     },
+     "37767": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #14 (Weapon Set 2)**\r\n- *Next node: Giantslayer*"
+     },
+     "39723": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #26**\r\n- *Next node: Mirage Deadeye*"
+     },
+     "40480": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #9 (Weapon Set 1)**\r\n- *Next node: Cooldown Recovery Rate*"
+     },
+     "41877": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #73**\r\n- *Next node: Projectile Damage*"
+     },
+     "42078": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #91**\r\n- *Next node: Skill Speed*"
+     },
+     "42250": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #19**\r\n- *Next node: Attribute*\r\n\r\n**Option:**\r\n{{color:#86bda3|Attribute}} is recommended"
+     },
+     "42416": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #11**\r\n- *Next node: Attribute*\r\n\r\n**Option:**\r\n{{color:#8888ff|Projectiles deal 20% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres}} is recommended"
+     },
+     "42750": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #104**\r\n- *Next node: Mana Cost Efficiency*"
+     },
+     "42781": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #5**\r\n- *Next node: Projectile Damage*"
+     },
+     "43562": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #7 (Weapon Set 1)**\r\n- *Next node: Sand in the Eyes*"
+     },
+     "43691": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #58**\r\n- *Next node: Attribute*"
+     },
+     "43877": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #13 (Weapon Set 1)**\r\n- *Next node: Attack Speed*"
+     },
+     "44204": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #44**\r\n- *Next node: Harness the Elements*"
+     },
+     "44430": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #38**\r\n- *Next node: Reusable Ammunition*"
+     },
+     "44566": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #11 (Weapon Set 2)**\r\n- *Next node: Attack Damage*"
+     },
+     "45712": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #42**\r\n- *Next node: Elemental Damage and Flammability Magnitude*"
+     },
+     "46854": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #68**\r\n- *Next node: Endless Munitions*"
+     },
+     "46961": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #3 (Weapon Set 1)**\r\n- *Next node: Bond of the Wolf*"
+     },
+     "48137": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #2 (Weapon Set 2)**\r\n- *Next node: Full Salvo*"
+     },
+     "48198": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #67**\r\n- *Next node: Projectile Speed*"
+     },
+     "48585": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #110**\r\n- *Next node: Catlike Agility*"
+     },
+     "48846": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #10 (Weapon Set 2)**\r\n- *Next node: Lightning Rod*"
+     },
+     "49220": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #63**\r\n- *Next node: Evasion and Energy Shield*"
+     },
+     "49356": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #88**\r\n- *Next node: Deflection and Energy Shield Delay*"
+     },
+     "49461": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #22 (Weapon Set 1)**"
+     },
+     "50635": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #100**\r\n- *Next node: Tenfold Attacks*"
+     },
+     "51336": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #28**\r\n- *Next node: Lightning Penetration*"
+     },
+     "51463": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #17 (Weapon Set 2)**\r\n- *Next node: Reduced Movement Penalty and Attack Damage while Moving*"
+     },
+     "51522": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #14 (Weapon Set 1)**\r\n- *Next node: Agile Succession*"
+     },
+     "52361": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #76**\r\n- *Next node: Kite Runner*"
+     },
+     "53566": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #22 (Weapon Set 2)**"
+     },
+     "53683": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #5 (Weapon Set 2)**\r\n- *Next node: Attack Damage*"
+     },
+     "53771": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #75**\r\n- *Next node: Projectile Damage*"
+     },
+     "53941": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #80**\r\n- *Next node: Energy Shield Delay*"
+     },
+     "53965": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #29**\r\n- *Next node: Flash Storm*"
+     },
+     "54127": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #40**\r\n- *Next node: Attribute ({{color:#c8676e|Attribute}})*"
+     },
+     "54176": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #52**\r\n- *Next node: Lightning Damage*"
+     },
+     "54675": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #33**\r\n- *Next node: Attribute*"
+     },
+     "55193": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #72**\r\n- *Next node: Attribute*"
+     },
+     "55429": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #6**\r\n- *Next node: Projectile Damage*"
+     },
+     "55463": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #53**\r\n- *Next node: General Electric*"
+     },
+     "55802": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #35**\r\n- *Next node: Crossbow Damage*"
+     },
+     "56045": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #60**\r\n- *Next node: Flow State*"
+     },
+     "56325": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #109**\r\n- *Next node: Evasion and Reduced Movement Penalty*"
+     },
+     "56453": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #7 (Weapon Set 2)**\r\n- *Next node: Forces of Nature*"
+     },
+     "56493": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #15 (Weapon Set 1)**\r\n- *Next node: Attribute ({{color:#c8676e|Attribute}})*"
+     },
+     "56651": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #1**\r\n- *Next node: Projectile Damage*"
+     },
+     "58593": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #85**\r\n- *Next node: Evasion and Energy Shield*"
+     },
+     "58814": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #34**\r\n- *Next node: Attribute*"
+     },
+     "59657": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #90**\r\n- *Next node: The Hollowkeeper*"
+     },
+     "60239": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #87**\r\n- *Next node: First Principle of the Hollow*"
+     },
+     "60505": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #8**\r\n- *Next node: Attribute ({{color:#c8676e|Attribute}})*\r\n\r\n**Option:**\r\n{{color:#a2cffb|Attribute}} is recommended"
+     },
+     "61461": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #10**\r\n- *Next node: Projectile Proximity Specialisation ({{color:#8888ff|Projectiles deal 20% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres}})*"
+     },
+     "62166": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #19 (Weapon Set 1)**\r\n- *Next node: Precision Salvo*"
+     },
+     "62841": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #79**\r\n- *Next node: Shimmering*"
+     },
+     "62984": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #65**\r\n- *Next node: Evasion and Energy Shield*"
+     },
+     "63064": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #82**\r\n- *Next node: Energy Shield Delay*"
+     },
+     "63445": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #6 (Weapon Set 1)**\r\n- *Next node: Attack Speed*"
+     },
+     "63731": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #13 (Weapon Set 2)**\r\n- *Next node: Attack Speed*"
+     },
+     "63888": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #16 (Weapon Set 1)**\r\n- *Next node: Accuracy and Attack Speed*\r\n\r\n**Option:**\r\n{{color:#c8676e|Attribute}} is recommended"
+     },
+     "64140": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #25**\r\n- *Next node: Projectile Damage*"
+     },
+     "65009": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #41**\r\n- *Next node: Elemental Damage and Flammability Magnitude*\r\n\r\n**Option:**\r\n{{color:#c8676e|Attribute}} is recommended"
+     },
+     "65437": {
+      "levels": [
+       92,
+       100
+      ],
+      "note": "**Allocation Step #81**\r\n- *Next node: Mystic Stance*"
+     }
+    }
+   },
+   "bpMissing": 0,
+   "slotHints": {
+    "Weapon 2": {
+     "name": "Intricate Crossbow (Str/Dex Base)",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. 169% increased Physical Damage (local)\n2. Adds # to # Physical Damage (local)\n3. Attacks Chain 5 additional times\n4. 3 to Level of all Projectile Skills\nOptional:\n1. Adds # to # Lightning Damage (local)\n2. Loads 2 additional bolts\n3. 15 to Level of all Attack Skills"
+    },
+    "Helmet": {
+     "name": "Ancestral Tiara (Int Base)",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. Allocates 1\n2. 70 to maximum Energy Shield (local)\n3. 120% increased Energy Shield (local)\n4. 34 to Intelligence\n5. Pseudo +40% total Elemental Resistance\nOptional:\n1. #% to Chaos Resistance"
+    },
+    "Amulet": {
+     "name": "Absent Amulet",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. 50 to Spirit\n2. 3 to Level of all Projectile Skills\n3. Allocates #\n4. #% increased Global Armour, Evasion and Energy Shield\nOptional:\n1. 5% to Quality of all Skills\n2. Pseudo +18% total to all Elemental Resistances"
+    },
+    "Body Armour": {
+     "name": "Assassin Garb (Dex/Int Base)",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. 100% increased Evasion and Energy Shield (local)\n2. # to Evasion Rating (local)\n3. # to maximum Energy Shield (local)\n4. Pseudo +40% total Elemental Resistance\n5. Gain Deflection Rating equal to 23% of Evasion Rating"
+    },
+    "Ring 2": {
+     "name": "Gold Ring",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. Adds # to # Lightning damage to Attacks\n2. Adds # to # Physical Damage to Attacks\n3. 15% to all Elemental Resistances\nOptional:\n1. Adds # to # Fire damage to Attacks\n2. Adds # to # Cold damage to Attacks\n3. #% increased Rarity of Items found\n4. -3% increased Attack Speed\n5. #% to Chaos Resistance"
+    },
+    "Ring 1": {
+     "name": "Kalandra's Touch",
+     "text": "Ring\nStat Priority\n-------------------\n1. Reflects opposite Ring (local)"
+    },
+    "Belt": {
+     "name": "Mageblood",
+     "text": "Utility Belt\nStat Priority\n-------------------\nRequired:\n1. Legacy of <Mage's Legacy> (local)\n2. Legacy of <Mage's Legacy> (local)\n3. Legacy of <Mage's Legacy> (local)\n4. Legacy of <Mage's Legacy> (local)\nOptional:\n1. All Mage's Legacies have (25-50)% increased effect per duplicate Mage's Legacy you have (local)"
+    },
+    "Boots": {
+     "name": "Sekhema Sandals (Int Base)",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. Immune to Chill\n2. 30% increased Movement Speed\n3. 55 to maximum Energy Shield (local)\n4. 95% increased Energy Shield (local)\nOptional:\n1. Pseudo +40% total Elemental Resistance\n2. 20% to Chaos Resistance"
+    },
+    "Gloves": {
+     "name": "Secured Wraps (Dex/Int Base)",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. Adds # to # Lightning damage to Attacks\n2. # to Level of all Projectile Skills\n3. #% Surpassing chance to fire an additional Projectile\nOptional:\n1. 140 to maximum Life\n2. 15% increased Attack Speed\n3. 26% increased Projectile Damage\n4. Pseudo +-1% total Elemental Resistance\n5. Adds 29 to # Cold damage to Attacks\n6. Gain Deflection Rating equal to 23% of Evasion Rating"
+    },
+    "Flask 1": {
+     "name": "Ultimate Life Flask",
+     "text": "Stat Priority\n-------------------\n1. #% increased Amount Recovered (local)\n2. #% increased Charges per use (local)"
+    },
+    "Weapon 1": {
+     "name": "Fungal Talisman (Str/Int Base)",
+     "text": "Stat Priority\n-------------------\nRequired:\n1. 30% increased Attack Speed (local)\n2. 8% increased Spirit Reservation Efficiency of Skills"
+    },
+    "Flask 2": {
+     "name": "Ultimate Mana Flask",
+     "text": "Stat Priority\n-------------------\n1. This Flask cannot be Used but applies its Effect constantly (local)\n2. #% increased Amount Recovered (local)"
+    }
+   }
+  }
+ }
+}
