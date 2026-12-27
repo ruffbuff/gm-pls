@@ -1,34 +1,34 @@
 {
- "version": "0.68.0",
+ "version": "0.68.1",
  "date": "2026-12-28",
- "title": "Установщик и галерея",
+ "title": "Сборки сообщества",
  "url": "https://github.com/ruffbuff/gm-pls/releases/latest",
  "en": {
-  "title": "Installer and gallery",
+  "title": "Community builds",
   "notes": {
    "new": [
-    "The installer is light now: the calculation engine is downloaded once at the first start and kept in the program data folder"
+    "Ready-made community builds appeared in Builds: Galvanic Rounds Deadeye, Rain of Arrows and Lightning Minion Infernalist. One click adds a build to Foreign"
    ],
    "better": [
-    "The build gallery looks like the Builds section: a list on the left, details on the right, search, sorting and tags"
+    "App data shows the server and the knowledge base as one row, extra text removed"
    ],
    "fixed": [
-    "Ascendancy nodes are no longer enlarged by the node size setting and no longer overlap"
+    "OpenCode, Kilo Code, Kimi Code, Qwen Code, MiniMax, OpenRouter and Moonshot got their own icons"
    ]
   }
  },
  "notes": {
   "new": [
-   "Установщик стал лёгким: движок расчётов скачивается один раз при первом запуске и хранится в папке данных программы"
+   "В «Сборках» появились готовые билды сообщества: Galvanic Rounds Deadeye, Rain of Arrows и Lightning Minion Infernalist. Один клик добавляет билд в «Чужие»"
   ],
   "better": [
-   "Галерея билдов оформлена так же, как раздел «Сборки»: список слева, подробности справа, поиск, сортировка и теги"
+   "В «Данных программы» сервер и база знаний показаны одной строкой, лишний текст убран"
   ],
   "fixed": [
-   "Узлы асценданси больше не раздуваются настройкой размера узлов и не налезают друг на друга"
+   "У OpenCode, Kilo Code, Kimi Code, Qwen Code, MiniMax, OpenRouter и Moonshot появились свои значки"
   ]
  },
- "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.0/GrindMePls-0.68.0-win.zip",
- "sha256": "72de51cb31a7659354d15f8e6bfffb8dbd4cb6c2f4ffedfc51867001eaf17f37",
- "size": 80942360
+ "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.1/GrindMePls-0.68.1-win.zip",
+ "sha256": "8191377fef164e2bbcf5dbc71d063b8f27c09f1c092c69e930f2973052e0e642",
+ "size": 80955273
 }
