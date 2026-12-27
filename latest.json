@@ -1,28 +1,32 @@
 {
- "version": "0.66.6",
+ "version": "0.67.0",
  "date": "2026-12-27",
- "title": "Русские названия везде",
+ "title": "Синхронизация и галерея билдов",
  "url": "https://github.com/ruffbuff/gm-pls/releases/latest",
  "en": {
-  "title": "Russian names everywhere",
+  "title": "Sync and build gallery",
   "notes": {
-   "new": [],
-   "better": [],
-   "fixed": [
-    "Gems, skills, tree nodes, classes and item modifiers are shown in Russian in the Russian interface instead of a mix with English",
-    "Labels on the Share and Before/After cards follow the interface language"
-   ]
+   "new": [
+    "Sign in and link your progress: builds and a few settings are the same on all your PCs; if both sides change a build, the other version is kept as a copy",
+    "Gallery: publish your builds, find others, like them, add them to Foreign and report unsuitable ones"
+   ],
+   "better": [
+    "Without signing in everything works as before: builds stay on your PC only"
+   ],
+   "fixed": []
   }
  },
  "notes": {
-  "new": [],
-  "better": [],
-  "fixed": [
-   "Камни, умения, узлы дерева, классы и строки модов в окне приложения теперь по-русски, а не вперемешку с английским",
-   "Подписи на карточках «Поделиться» и «До и после» следуют языку интерфейса"
-  ]
+  "new": [
+   "Вошли в аккаунт и связали прогресс — билды и часть настроек одинаковы на всех ваших ПК, при двух правках сразу вторая версия сохраняется копией",
+   "Галерея: публикуйте свои билды, ищите чужие, ставьте лайки, добавляйте себе в «Чужие» и жалуйтесь на неподходящие"
+  ],
+  "better": [
+   "Без входа всё работает как раньше: билды остаются только на вашем ПК"
+  ],
+  "fixed": []
  },
- "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.66.6/GrindMePls-0.66.6-win.zip",
- "sha256": "1b931aea9b670c2d9b5239807f7ef1f9734a2261fd3fe027f1328964ca941f4f",
- "size": 97864421
+ "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.67.0/GrindMePls-0.67.0-win.zip",
+ "sha256": "df412d695b4388e0ed13c1826b2ced204c115557d52e771328a617595c0fe575",
+ "size": 97872828
 }
