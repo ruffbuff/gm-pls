@@ -29,4 +29,4 @@ Submit [community builds](builds) by pull request. Use [Issues](../../issues/new
 
 Prices come from the GGG exchange and poe.ninja. Game data includes [RePoE](https://repoe-fork.github.io/poe2). Path of Building handles calculations. The app does not read game memory, control your character or make purchases.
 
-Independent project. Neither affiliated with nor endorsed by Grinding Gear Games. [Application license](LICENSE) · [Builds and descriptions — CC BY 4.0](builds/LICENSE).
+Independent project. Neither affiliated with nor endorsed by Grinding Gear Games. [Application license](LICENSE) · [Builds and descriptions — MIT](builds/LICENSE).
