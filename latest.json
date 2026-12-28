@@ -1,26 +1,40 @@
 {
- "version": "0.68.6",
+ "version": "0.68.7",
  "date": "2026-12-28",
- "title": "Подробности билдов сообщества",
+ "title": "Шрифты и мелочи",
  "url": "https://github.com/ruffbuff/gm-pls/releases/latest",
  "en": {
-  "title": "Community build details",
+  "title": "Fonts and small fixes",
   "notes": {
-   "new": [],
-   "better": [
-    "Community builds in the gallery show the author's skill links, tree nodes and items"
+   "new": [
+    "New fonts: Source Sans 3 for text and Philosopher for titles"
    ],
-   "fixed": []
+   "better": [
+    "Community builds in the gallery show skill links, tree nodes and items",
+    "The Calculations row in app data is checked every hour",
+    "The settings gear brightens on hover like the other menu icons"
+   ],
+   "fixed": [
+    "The item properties window is translated in the English interface",
+    "In crafting, blocks keep their size when the material group changes"
+   ]
   }
  },
  "notes": {
-  "new": [],
-  "better": [
-   "У билдов сообщества в галерее видны связки умений, узлы дерева и вещи автора"
+  "new": [
+   "Новые шрифты: Source Sans 3 для текста и Philosopher для заголовков"
   ],
-  "fixed": []
+  "better": [
+   "У билдов сообщества в галерее видны связки, узлы дерева и вещи",
+   "Строка «Расчёты» в данных приложения проверяется каждый час",
+   "Шестерёнка настроек при наведении становится ярче, как остальные значки меню"
+  ],
+  "fixed": [
+   "В английском интерфейсе переведено окно свойств предмета",
+   "В крафте блоки не меняют размер при смене группы материалов"
+  ]
  },
- "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.6/GrindMePls-0.68.6-win.zip",
- "sha256": "757972d65c1c7d61647a03d01c24ef22d65e78f40a801844619e7945cb3b90d7",
- "size": 80958815
+ "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.7/GrindMePls-0.68.7-win.zip",
+ "sha256": "b269e62f55e0cf95faf75b06b909fc663007f2aea76e9ea5e49652d264b14d10",
+ "size": 81271550
 }
