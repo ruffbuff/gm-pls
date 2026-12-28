@@ -1,32 +1,30 @@
 {
- "version": "0.68.8",
+ "version": "0.68.9",
  "date": "2026-12-28",
- "title": "Язык и карточка",
+ "title": "Обновления и чат",
  "url": "https://github.com/ruffbuff/gm-pls/releases/latest",
  "en": {
-  "title": "Language and share card",
+  "title": "Updates and chat",
   "notes": {
    "new": [],
    "better": [
-    "The share card shows the real passive tree of the build and the new fonts"
+    "The app checks for new versions every 10 minutes and when you return to the window; while an update waits, the settings gear shows a dot"
    ],
    "fixed": [
-    "English interface: overlay windows, resistance labels, import messages, loot filter and comparison texts are translated",
-    "Numbers and decimals in the cards follow the interface language"
+    "Removed the extra gap at the top of the assistant chat"
    ]
   }
  },
  "notes": {
   "new": [],
   "better": [
-   "Карточка «Поделиться» показывает настоящее дерево пассивок билда и новые шрифты"
+   "Приложение проверяет новые версии каждые 10 минут и при возвращении в окно; пока обновление ждёт, у шестерёнки настроек горит точка"
   ],
   "fixed": [
-   "Английский интерфейс: переведены окна оверлея, подписи сопротивлений, сообщения импорта, тексты фильтра лута и сравнения",
-   "Числа и десятичные знаки в карточках следуют языку интерфейса"
+   "В чате с помощником убран лишний отступ сверху"
   ]
  },
- "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.8/GrindMePls-0.68.8-win.zip",
- "sha256": "30c72808c4a082c73ead2ff112e6f0ce08ad42b0cd29fed1edcda1b1cf8d1da3",
- "size": 81272786
+ "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.9/GrindMePls-0.68.9-win.zip",
+ "sha256": "84238732d78c91186ba7209f2fa5c02d13573bb60c1beba3d5fb6815f3f11382",
+ "size": 81273467
 }
