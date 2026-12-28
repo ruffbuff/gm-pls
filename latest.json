@@ -1,26 +1,26 @@
 {
- "version": "0.68.5",
+ "version": "0.68.6",
  "date": "2026-12-28",
- "title": "Билды сообщества в галерее",
+ "title": "Подробности билдов сообщества",
  "url": "https://github.com/ruffbuff/gm-pls/releases/latest",
  "en": {
-  "title": "Community builds in the gallery",
+  "title": "Community build details",
   "notes": {
-   "new": [
-    "Three community builds (Deadeye, Infernalist, Master at Arms) now come first in the gallery: open one and add it to your own with a click"
+   "new": [],
+   "better": [
+    "Community builds in the gallery show the author's skill links, tree nodes and items"
    ],
-   "better": [],
    "fixed": []
   }
  },
  "notes": {
-  "new": [
-   "Три билда сообщества (Deadeye, Infernalist, Master at Arms) теперь стоят в галерее первыми: открыть и добавить к себе можно одним нажатием"
+  "new": [],
+  "better": [
+   "У билдов сообщества в галерее видны связки умений, узлы дерева и вещи автора"
   ],
-  "better": [],
   "fixed": []
  },
- "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.5/GrindMePls-0.68.5-win.zip",
- "sha256": "bfb6402475a59a55d8c9f134ddb96378814f0b33b91b97ce8bd55f1a69d9a2f9",
- "size": 80958066
+ "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.6/GrindMePls-0.68.6-win.zip",
+ "sha256": "757972d65c1c7d61647a03d01c24ef22d65e78f40a801844619e7945cb3b90d7",
+ "size": 80958815
 }
