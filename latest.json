@@ -1,40 +1,32 @@
 {
- "version": "0.68.7",
+ "version": "0.68.8",
  "date": "2026-12-28",
- "title": "Шрифты и мелочи",
+ "title": "Язык и карточка",
  "url": "https://github.com/ruffbuff/gm-pls/releases/latest",
  "en": {
-  "title": "Fonts and small fixes",
+  "title": "Language and share card",
   "notes": {
-   "new": [
-    "New fonts: Source Sans 3 for text and Philosopher for titles"
-   ],
+   "new": [],
    "better": [
-    "Community builds in the gallery show skill links, tree nodes and items",
-    "The Calculations row in app data is checked every hour",
-    "The settings gear brightens on hover like the other menu icons"
+    "The share card shows the real passive tree of the build and the new fonts"
    ],
    "fixed": [
-    "The item properties window is translated in the English interface",
-    "In crafting, blocks keep their size when the material group changes"
+    "English interface: overlay windows, resistance labels, import messages, loot filter and comparison texts are translated",
+    "Numbers and decimals in the cards follow the interface language"
    ]
   }
  },
  "notes": {
-  "new": [
-   "Новые шрифты: Source Sans 3 для текста и Philosopher для заголовков"
-  ],
+  "new": [],
   "better": [
-   "У билдов сообщества в галерее видны связки, узлы дерева и вещи",
-   "Строка «Расчёты» в данных приложения проверяется каждый час",
-   "Шестерёнка настроек при наведении становится ярче, как остальные значки меню"
+   "Карточка «Поделиться» показывает настоящее дерево пассивок билда и новые шрифты"
   ],
   "fixed": [
-   "В английском интерфейсе переведено окно свойств предмета",
-   "В крафте блоки не меняют размер при смене группы материалов"
+   "Английский интерфейс: переведены окна оверлея, подписи сопротивлений, сообщения импорта, тексты фильтра лута и сравнения",
+   "Числа и десятичные знаки в карточках следуют языку интерфейса"
   ]
  },
- "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.7/GrindMePls-0.68.7-win.zip",
- "sha256": "b269e62f55e0cf95faf75b06b909fc663007f2aea76e9ea5e49652d264b14d10",
- "size": 81271550
+ "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.8/GrindMePls-0.68.8-win.zip",
+ "sha256": "30c72808c4a082c73ead2ff112e6f0ce08ad42b0cd29fed1edcda1b1cf8d1da3",
+ "size": 81272786
 }

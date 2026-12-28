@@ -7,6 +7,13 @@
 > **Бета.** Выпуски лежат в разделе [Releases](../../releases). Отсюда же программа обновляет себя сама.
 
 
+## Как выглядит
+
+<p align="center"><img src="images/overview.png" alt="Билд в одном окне: снаряжение, камни, дерево пассивок и расчёт" width="800"></p>
+<p align="center"><img src="images/tree.png" alt="Дерево пассивок с ассендансами" width="800"></p>
+<p align="center"><img src="images/share.png" alt="Карточка билда для публикации" width="800"></p>
+<p align="center"><img src="images/progress.png" alt="До и после: что дала каждая правка" width="800"></p>
+
 ## Установка
 
 В [Releases](../../releases) запустите скачанный файл `*-setup.exe`. Для переносной версии распакуйте ZIP целиком и запустите `Grind Me Pls.exe` рядом с папкой `engine`.

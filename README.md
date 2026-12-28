@@ -7,6 +7,13 @@ A Windows desktop app for Path of Exile 2: builds, gear, gems, the passive tree,
 > **Beta.** Releases are published under [Releases](../../releases). The app can update itself from here.
 
 
+## What it looks like
+
+<p align="center"><img src="images/overview.png" alt="A build in one window: gear, gems, passive tree and calculation" width="800"></p>
+<p align="center"><img src="images/tree.png" alt="Passive tree with ascendancies" width="800"></p>
+<p align="center"><img src="images/share.png" alt="Share card of a build" width="800"></p>
+<p align="center"><img src="images/progress.png" alt="Before and after: what every change gave you" width="800"></p>
+
 ## Install
 
 Download and run the Windows installer ending in `-setup.exe` from [Releases](../../releases). For a portable copy, extract the full ZIP and keep `engine` beside `Grind Me Pls.exe`.
