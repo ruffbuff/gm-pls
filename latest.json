@@ -1,30 +1,26 @@
 {
- "version": "0.68.4",
+ "version": "0.68.5",
  "date": "2026-12-28",
- "title": "Язык и крафт",
+ "title": "Билды сообщества в галерее",
  "url": "https://github.com/ruffbuff/gm-pls/releases/latest",
  "en": {
-  "title": "Language and crafting",
+  "title": "Community builds in the gallery",
   "notes": {
-   "new": [],
+   "new": [
+    "Three community builds (Deadeye, Infernalist, Master at Arms) now come first in the gallery: open one and add it to your own with a click"
+   ],
    "better": [],
-   "fixed": [
-    "In the English interface the item properties window and labels like \"Suffix · tiers 8\" stayed in Russian: translated, and composed strings are now translated by their known parts",
-    "\"Tier\" was translated as \"shooting range\": fixed",
-    "In crafting the blocks changed size when switching the material group: the size is now always the same"
-   ]
+   "fixed": []
   }
  },
  "notes": {
-  "new": [],
+  "new": [
+   "Три билда сообщества (Deadeye, Infernalist, Master at Arms) теперь стоят в галерее первыми: открыть и добавить к себе можно одним нажатием"
+  ],
   "better": [],
-  "fixed": [
-   "В английском интерфейсе окно свойств предмета и подписи вроде «Суффикс · тиров 8» оставались на русском: переведено, составные строки переводятся по известным частям",
-   "«Тир» переводился как «shooting range»: исправлено",
-   "В крафте блоки меняли размер при смене группы материалов: теперь размер всегда одинаковый"
-  ]
+  "fixed": []
  },
- "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.4/GrindMePls-0.68.4-win.zip",
- "sha256": "d022ecf6c957dca8e8b6a6135d72a98c9d099d967490450c2c061ef88d369ed2",
- "size": 80957498
+ "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.5/GrindMePls-0.68.5-win.zip",
+ "sha256": "bfb6402475a59a55d8c9f134ddb96378814f0b33b91b97ce8bd55f1a69d9a2f9",
+ "size": 80958066
 }
