@@ -1,30 +1,36 @@
 {
- "version": "0.68.9",
+ "version": "0.68.10",
  "date": "2026-12-28",
- "title": "Обновления и чат",
+ "title": "Скорость и оверлей",
  "url": "https://github.com/ruffbuff/gm-pls/releases/latest",
  "en": {
-  "title": "Updates and chat",
+  "title": "Speed and overlay",
   "notes": {
    "new": [],
    "better": [
-    "The app checks for new versions every 10 minutes and when you return to the window; while an update waits, the settings gear shows a dot"
+    "The app starts faster and uses less memory: gem level tables and tree pictures load when needed",
+    "While the game is in front, the snow and lights in the app window stand still"
    ],
    "fixed": [
-    "Removed the extra gap at the top of the assistant chat"
+    "Overlay: listings go from cheapest to most expensive, even when prices are in different currencies",
+    "Overlay: the stash count no longer includes the inventory",
+    "Overlay: the stash card opens in full, not as a header only"
    ]
   }
  },
  "notes": {
   "new": [],
   "better": [
-   "Приложение проверяет новые версии каждые 10 минут и при возвращении в окно; пока обновление ждёт, у шестерёнки настроек горит точка"
+   "Приложение стартует быстрее и занимает меньше памяти: таблицы уровней камней и картинки дерева грузятся по мере надобности",
+   "Пока открыта игра, снег и огни в окне приложения стоят"
   ],
   "fixed": [
-   "В чате с помощником убран лишний отступ сверху"
+   "Оверлей: лоты идут от дешёвого к дорогому, даже если цены в разных валютах",
+   "Оверлей: подсчёт тайника не включает инвентарь",
+   "Оверлей: карточка тайника открывается целиком, а не одной шапкой"
   ]
  },
- "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.9/GrindMePls-0.68.9-win.zip",
- "sha256": "84238732d78c91186ba7209f2fa5c02d13573bb60c1beba3d5fb6815f3f11382",
- "size": 81273467
+ "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.10/GrindMePls-0.68.10-win.zip",
+ "sha256": "6e8cb69d2d8a305e1d88ee6a7438067db16072c587cd5a804ece4afe7ad8cea5",
+ "size": 81807490
 }
