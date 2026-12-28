@@ -1,32 +1,26 @@
 {
- "version": "0.68.2",
+ "version": "0.68.3",
  "date": "2026-12-28",
- "title": "Исправления языка и дерева",
+ "title": "Сервер снова доступен",
  "url": "https://github.com/ruffbuff/gm-pls/releases/latest",
  "en": {
-  "title": "Language and tree fixes",
+  "title": "Server is back",
   "notes": {
    "new": [],
-   "better": [
-    "All pages have the same gap above and below, so blocks no longer touch the bar"
-   ],
+   "better": [],
    "fixed": [
-    "Ascendancy nodes lost their picture after being taken (Master at Arms and others): it stays now",
-    "The update window and item names in Compare and Craft sometimes stayed in Russian with the English interface: fixed"
+    "Version 0.68.2 could not reach the server (sign-in and gallery said \"server unavailable\"): the server address was missing from the build. Fixed"
    ]
   }
  },
  "notes": {
   "new": [],
-  "better": [
-   "У всех страниц одинаковый отступ сверху и снизу, блоки не прилипают к панели"
-  ],
+  "better": [],
   "fixed": [
-   "В узлах ассенданси после выбора пропадала картинка (Master at Arms и другие): теперь она на месте",
-   "Окно обновления, названия вещей в сравнении и в крафте иногда оставались на русском при английском интерфейсе: исправлено"
+   "В версии 0.68.2 не работали вход и галерея («сервер недоступен»): адрес сервера не попал в сборку. Исправлено"
   ]
  },
- "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.2/GrindMePls-0.68.2-win.zip",
- "sha256": "7a51032a6ced052f067dc82dc70bf1ed59b22aa26fd0b281564555d5312d16f3",
- "size": 80955796
+ "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.3/GrindMePls-0.68.3-win.zip",
+ "sha256": "a43b17a765908a733c53808cc138bea015ac240e2e5fa3db25585275f63da511",
+ "size": 80956726
 }
