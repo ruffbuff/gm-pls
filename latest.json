@@ -1,15 +1,17 @@
 {
- "version": "0.68.3",
+ "version": "0.68.4",
  "date": "2026-12-28",
- "title": "Сервер снова доступен",
+ "title": "Язык и крафт",
  "url": "https://github.com/ruffbuff/gm-pls/releases/latest",
  "en": {
-  "title": "Server is back",
+  "title": "Language and crafting",
   "notes": {
    "new": [],
    "better": [],
    "fixed": [
-    "Version 0.68.2 could not reach the server (sign-in and gallery said \"server unavailable\"): the server address was missing from the build. Fixed"
+    "In the English interface the item properties window and labels like \"Suffix · tiers 8\" stayed in Russian: translated, and composed strings are now translated by their known parts",
+    "\"Tier\" was translated as \"shooting range\": fixed",
+    "In crafting the blocks changed size when switching the material group: the size is now always the same"
    ]
   }
  },
@@ -17,10 +19,12 @@
   "new": [],
   "better": [],
   "fixed": [
-   "В версии 0.68.2 не работали вход и галерея («сервер недоступен»): адрес сервера не попал в сборку. Исправлено"
+   "В английском интерфейсе окно свойств предмета и подписи вроде «Суффикс · тиров 8» оставались на русском: переведено, составные строки переводятся по известным частям",
+   "«Тир» переводился как «shooting range»: исправлено",
+   "В крафте блоки меняли размер при смене группы материалов: теперь размер всегда одинаковый"
   ]
  },
- "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.3/GrindMePls-0.68.3-win.zip",
- "sha256": "a43b17a765908a733c53808cc138bea015ac240e2e5fa3db25585275f63da511",
- "size": 80956726
+ "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.4/GrindMePls-0.68.4-win.zip",
+ "sha256": "d022ecf6c957dca8e8b6a6135d72a98c9d099d967490450c2c061ef88d369ed2",
+ "size": 80957498
 }
