@@ -1,34 +1,32 @@
 {
- "version": "0.68.1",
+ "version": "0.68.2",
  "date": "2026-12-28",
- "title": "Сборки сообщества",
+ "title": "Исправления языка и дерева",
  "url": "https://github.com/ruffbuff/gm-pls/releases/latest",
  "en": {
-  "title": "Community builds",
+  "title": "Language and tree fixes",
   "notes": {
-   "new": [
-    "Ready-made community builds appeared in Builds: Galvanic Rounds Deadeye, Rain of Arrows and Lightning Minion Infernalist. One click adds a build to Foreign"
-   ],
+   "new": [],
    "better": [
-    "App data shows the server and the knowledge base as one row, extra text removed"
+    "All pages have the same gap above and below, so blocks no longer touch the bar"
    ],
    "fixed": [
-    "OpenCode, Kilo Code, Kimi Code, Qwen Code, MiniMax, OpenRouter and Moonshot got their own icons"
+    "Ascendancy nodes lost their picture after being taken (Master at Arms and others): it stays now",
+    "The update window and item names in Compare and Craft sometimes stayed in Russian with the English interface: fixed"
    ]
   }
  },
  "notes": {
-  "new": [
-   "В «Сборках» появились готовые билды сообщества: Galvanic Rounds Deadeye, Rain of Arrows и Lightning Minion Infernalist. Один клик добавляет билд в «Чужие»"
-  ],
+  "new": [],
   "better": [
-   "В «Данных программы» сервер и база знаний показаны одной строкой, лишний текст убран"
+   "У всех страниц одинаковый отступ сверху и снизу, блоки не прилипают к панели"
   ],
   "fixed": [
-   "У OpenCode, Kilo Code, Kimi Code, Qwen Code, MiniMax, OpenRouter и Moonshot появились свои значки"
+   "В узлах ассенданси после выбора пропадала картинка (Master at Arms и другие): теперь она на месте",
+   "Окно обновления, названия вещей в сравнении и в крафте иногда оставались на русском при английском интерфейсе: исправлено"
   ]
  },
- "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.1/GrindMePls-0.68.1-win.zip",
- "sha256": "8191377fef164e2bbcf5dbc71d063b8f27c09f1c092c69e930f2973052e0e642",
- "size": 80955273
+ "zip": "https://github.com/ruffbuff/gm-pls/releases/download/v0.68.2/GrindMePls-0.68.2-win.zip",
+ "sha256": "7a51032a6ced052f067dc82dc70bf1ed59b22aa26fd0b281564555d5312d16f3",
+ "size": 80955796
 }
